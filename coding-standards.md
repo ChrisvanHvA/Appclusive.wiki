@@ -7,8 +7,6 @@
 This document describes the coding conventions and standards used in this project.
 
 <br>
-<hr>
-<br>
 
 ## General
 
@@ -25,8 +23,6 @@ This document describes the coding conventions and standards used in this projec
 - [prettier?]
 
 <br>
-<hr>
-<br>
 
 ## HTML
 
@@ -39,8 +35,6 @@ This document describes the coding conventions and standards used in this projec
 - Try to keep image file sizes as small as possible. Think about using SVGs and WebP where possible.
   - Tip: You can convert image easily to webp using [xnConvert](https://www.xnview.com/en/xnconvert/).
 
-<br>
-<hr>
 <br>
 
 ## CSS
@@ -64,8 +58,6 @@ This document describes the coding conventions and standards used in this projec
 - Try using shorthand properties where possible. For example, use `margin: 0;` instead of `margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0;`.
 
 <br>
-<hr>
-<br>
 
 ## Javascript
 
@@ -78,8 +70,6 @@ This document describes the coding conventions and standards used in this projec
 - Use arrow functions where possible.
 - [more?]
 
-<br>
-<hr>
 <br>
 
 ## Other
