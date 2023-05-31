@@ -1,5 +1,5 @@
 # Appclusive
-* [🏠Home](/)
+* [🏠Home](https://github.com/ChrisvanHvA/Appclusive/wiki)
 
 ## Documentation
 
