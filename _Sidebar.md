@@ -1,5 +1,5 @@
 # Appclusive
-* [🏠Home](https://github.com/sasjakoning/weekly-nerd-2223/wiki)
+* [🏠Home](/)
 
 ## Documentation
 
