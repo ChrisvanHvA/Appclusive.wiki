@@ -57,14 +57,14 @@ For JS we use ES6 and kind of follow the same coding standards as [MDN](https://
 
 ```javascript
 const example = () => {
-    console.log(`Hello world!`);
+    console.log('Hello world!');
 }
 ```
 
 and **not**:
 
 ```javascript
-const example = () => { console.log(`Hello world`); }
+const example = () => { console.log('Hello world'); }
 ```
 As seen in the examples above, ES6 uses backticks rather than regular quotations.
 
