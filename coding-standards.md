@@ -3,7 +3,6 @@
 In any software development project, maintaining consistent coding standards is vital for promoting readability, maintainability, and collaboration among developers. This wiki page serves as a comprehensive guide to outline the coding standards and best practices we follow within our team.
 
 ## Code comments 💬
-
 Creating a well-organized and documented codebase can greatly enhance the readability and maintainability of our project. Here are some guidelines to follow when structuring the code and incorporating comments for clarity:
 
 - Section your code logically: Divide your code into sections to improve readability and make it easier for others to navigate through your code. To achieve this, you can utilize dividers. You can use [Comment Divider](https://marketplace.visualstudio.com/items?itemName=stackbreak.comment-divider) extension for VSCode to make this easier. When using this extension, set you divider length to 40 in settings for consistency.
