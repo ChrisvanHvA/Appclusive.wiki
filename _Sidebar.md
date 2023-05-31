@@ -1,11 +1,15 @@
 # Appclusive
-* [🏠Home](https://github.com/ChrisvanHvA/Appclusive/wiki)
+* [🏠Home](Home)
+
+## Configuration
+
+* [👮 Git strategy](Version-control)
+* [⚙️ Coding Standards](Coding-standards)
 
 ## Documentation
 
 * [📚Research]()
-* [📚Debrief](https://github.com/ChrisvanHvA/Appclusive/wiki/coding-standards)
-* [⚙️Coding Standards](https://github.com/ChrisvanHvA/Appclusive/wiki/coding-standards)
+* [📚Debrief](Debrief)
 * [✂️Breakdown]()
 
 ## Product biography
