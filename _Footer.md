@@ -1,0 +1,1 @@
+Appclusive | Maijla Ikiz, Chris Gabriel III, Nina Vens, Laurens Duin, Eva Zaadnoordijk, Sasja Koning | Minor Web Development | CMD Amsterdam | 2023
