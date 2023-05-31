@@ -21,11 +21,7 @@ The WCAG guidelines for accessibility are unknown to many UX designers, they exp
 
 The goal for this project is to create a digital prototype of the Appclusive tool. The prototype should be ready for testing with users.
 
-OPLEVERING HIER OOK NOG BIJ ZETTEN WIEWOEWIEWOEIWEIOWIEOEW
-
-Beschrijf zo concreet mogelijk wat je oplevert.
-    Beschrijf exact wat er wordt opgeleverd (product/dienst)
-    Welke tone of voice hanteer je? Huisstijl?
+At the end of the "meesterproef", we will deliver a fully functional progressive web application built in HTML/CSS/JS/NodeJS based on the requirements (see below). We will also strive to adhere to the Appclusive branding as much as possible.
 
 ## Requirements
 
