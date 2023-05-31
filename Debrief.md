@@ -31,13 +31,14 @@ Beschrijf zo concreet mogelijk wat je oplevert.
 
 Below is a list of the minimal requirements for the prototype. These requirements are based on the wishes of the client.
 
-- Checklist based on the WCAG guidelines
-- Progress bar based on the checklist
-- Complete tasks from checklist
-- Overview page with projects
+- Checklist based on the WCAG guidelines from the provided API
+- Users should be able to maintain the WCAG checklist
+- Progress bar indicating how many checklist items have been completed
+- Overview page of all projects that a user is linked to
+- Display WCAG level of a checklist item (A, AA, AAA)
 - Ability to create new projects
-- Responsive design
-- Darkmode / lightmode
+- Application must be able to work on several devices with different screen sizes (responsive)
+- Incorporate a dark/light mode
 
 ## Target audience
 
