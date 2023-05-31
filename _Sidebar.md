@@ -3,8 +3,8 @@
 
 ## Configuration
 
-* [👮 Git strategy](Version-control)
-* [⚙️ Coding Standards](Coding-standards)
+* [👮 Git strategy](<Version control>)
+* [⚙️ Coding Standards](<Coding standards>)
 
 ## Documentation
 
