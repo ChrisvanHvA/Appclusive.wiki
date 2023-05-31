@@ -3,15 +3,6 @@
 - **Name**: Sanne Duinker
 - **Email**: sanne@duinker.eu
 
-2. Achtergrondinformatie
-
-Wie is de opdrachtgever?
-
-    Welke diensten biedt hij aan?
-    Wat zijn de unique selling points van het bedrijf?
-    Zijn er belangrijk mijlpalen of gebeurtenissen?
-    …
-
 ## Background information
 
 Sanne Duinker is a recenty graduated from the HvA for the Communication and Multimedia Design course. For her graduation project she made a prototype called Appclusive. Currently Sanne is working at App-Vise, a company in Heerhugowaard.
