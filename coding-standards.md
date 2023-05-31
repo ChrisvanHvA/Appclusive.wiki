@@ -14,11 +14,13 @@ This document describes the coding conventions and standards used in this projec
 
 - Try to section your code logically with dividers. You can use [Comment Divider](https://marketplace.visualstudio.com/items?itemName=stackbreak.comment-divider) extension for VSCode to make this easier. When using this extension, set you divider length to 40 in settings for consistency.
 - Use comments to explain your code where necessary. Try to keep your code as self-explanatory as possible, but don't be afraid to use comments where necessary.
-- [more?]
+- When making sectioning comments, use capital letters and add a hashtag to the start for easy navigation. For example: `#SECTION NAME`.
+
+
 
 ### Formatting
 
-- [prettier?]
+- Use prettier to format your code. You can install [this](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) extension for VSCode to make this easier. CSS is excluded from formatting with Prettier.
 
 <br>
 
@@ -47,7 +49,6 @@ This document describes the coding conventions and standards used in this projec
 
 ### Naming conventions
 - [Naming convention for classes? BEM or something else?]
-- [camelCase? Or kebab-case?]
 
 ### Formatting
 
