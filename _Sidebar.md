@@ -14,14 +14,14 @@
 
 ## Product biography
 
-### Chris Gabriel III
+### [Chris Gabriel III](<Productbiografie Chris>)
 
-### Eva Zaadnoordijk
+### [Eva Zaadnoordijk](<Productbiografie Eva>)
 
-### Laurens Duin
+### [😼Laurens Duin](<Productbiografie Laurens>)
 
-### Maijla Ikiz
+### [Maijla Ikiz](<Productbiografie Maijla>)
 
-### Nina Vens
+### [Nina Vens](<Productbiografie Nina>)
 
-### Sasja Koning
+### [Sasja Koning](<Productbiografie Sasja>)
