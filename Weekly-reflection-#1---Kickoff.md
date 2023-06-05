@@ -1,5 +1,3 @@
-# Weekly reflection #1 - Kickoff
-
 In the first week of our final assignment of the minor Web design & development, we picked a cozy little spot in the classroom to build a miniature office where we can fully immerse ourselves in this project
 
 After preparing ourselves we first had the idea to split our group up in two teams of three, but after our first meeting with Sanne we thought it would be in everyone's best interest to combine our strength and create one group consisting of 6 members.
