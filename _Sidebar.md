@@ -23,6 +23,7 @@
 ### [Maijla Ikiz](<Productbiografie Maijla>)
 
 ### [Nina Vens](<Productbiografie Nina>)
+* [Week 1](<nina-week-1>)
 
 ### [Sasja Koning](<Productbiografie Sasja>)
 
