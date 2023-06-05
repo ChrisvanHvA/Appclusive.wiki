@@ -12,6 +12,10 @@
 * [📚Debrief](Debrief)
 * [✂️Breakdown]()
 
+## Weekly reflection 
+* [Reflection - Week 1](https://github.com/ChrisvanHvA/Appclusive/wiki/Weekly-reflection-%231---Kickoff)
+
+
 ## Product biography
 
 ### [Chris Gabriel III](<Productbiografie Chris>)
