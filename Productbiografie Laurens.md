@@ -16,3 +16,10 @@ After our initial setup was completed, I went work on the "project card componen
 ## Week 2
 
 > 05-06-2023 - 09-06-2023
+
+In week 2, I started working on the mobile version of the navigation. The mobile nav is a header with some more colorful / playful styling. This is done to simulate a more "appy" look and feel. The mobile and desktop version of the nav are two seperate HTML containers built into a singular handlebars component. This is done so any page that has the desktop navigation, also has the mobile navigation. Both navigations are conditionally shown using css `max-width` breakpoints. Below is a picture of what the mobile navigation currently looks like. Note that the colors are not final and will change in the future.
+
+<p align="center">
+	<!-- todo: normaal plaatje zonder pis -->
+	<img src="images-laurens/s2-mobile-nav.png" alt="mobile navigation header">
+</p>
