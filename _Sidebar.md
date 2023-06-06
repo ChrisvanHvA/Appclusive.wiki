@@ -31,6 +31,7 @@
 ### [Nina Vens](<Productbiografie Nina>)
 
 * [Week 1](<nina-week-1>)
+* [Week 2](<nina-week-2>)
 
 ### [Sasja Koning](<Productbiografie Sasja>)
 
