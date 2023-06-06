@@ -10,4 +10,6 @@ Our client has a detailed desktop design, but a mobile design is still missing. 
 
 ![1op1](https://github.com/ChrisvanHvA/Appclusive/assets/89778503/f1878ac7-e794-40ff-b488-288536b02e66)
 
-We quickly realised that this does the job, but is not as catchy as we want it to be. This caused us to start a redesign.
+We quickly realised that this does the job, but is not as catchy as we want it to be. This caused us to start a redesign. The main goal of the redesign was to add a little more fun. We wanted to really create an app vibe for the mobile design. We started with the most important page (the other pages will be picked up next week):
+
+![dashboard](https://github.com/ChrisvanHvA/Appclusive/assets/89778503/e63e66c1-f46d-4212-a827-8da33ed413d4)
