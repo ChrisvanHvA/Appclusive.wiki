@@ -13,7 +13,7 @@
 * [✂️Breakdown]()
 
 ## Weekly reflection 
-* [Reflection - Week 1](https://github.com/ChrisvanHvA/Appclusive/wiki/Weekly-reflection-%231---Kickoff)
+* [Reflection - Week 1](<Weekly reflection 1 Kickoff>)
 
 
 ## Product biography
@@ -24,9 +24,12 @@
 
 ### [😼Laurens Duin](<Productbiografie Laurens>)
 
+* [Week 1](<Productbiografie Laurens#week-1>)
+
 ### [Maijla Ikiz](<Productbiografie Maijla>)
 
 ### [Nina Vens](<Productbiografie Nina>)
+
 * [Week 1](<nina-week-1>)
 
 ### [Sasja Koning](<Productbiografie Sasja>)
