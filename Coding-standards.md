@@ -73,4 +73,4 @@ However, here are a few other specific rulesets we keep in mind when we am codin
 - Space between control statement keyword, function, or loop keyword and its opening bracket — `if () { ... }` or `for () { ... }`
 - Put comments on seperate lines preceding the code they are referring to
 - When declaring variables, use `const` and `let`
-- When declaring vairables, use clear variable names
+- When declaring variables, use clear variable names
