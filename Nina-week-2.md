@@ -1,0 +1,220 @@
+For the content of our site, an API would be provided to us. But for some reason we never got the link of that API, so we decided to take matters into our own hands. We found a [website](https://www.a11yproject.com/checklist/) that has rewritten the WCAG guidelines into a more understandble version and decided to scrape the website.
+
+I'd personally never tried webscraping before but it sounded interesting so I decided to give it a go. I followed the [tutorial: 'Web Scraping with Puppeteer & Node.js'](https://www.youtube.com/watch?v=lgyszZhAZOI), and quickly realised that it wasn't as difficult as I thought it would be. The tutorial gave me enough information to get started, and I was able to start playing around. 
+
+When trying to scrape, I quickly stumbled upon items that aren't immediately shown (which means they're not in the DOM, and you can't scrape them) on the website, but are shown when you click on the item. To fix this you can tell your webscraper to first click the item, and then scrape the information.
+
+I scraped the necessary information and added it to a JSON file, so it could be used in the project. I quickly realised that the website (so now also the JSON file) missed an important piece of information. The website didn't contain the level of WCAG, which is important to know when you're trying to make your website accessible. The website did contain a link to the official WCAG guidelines, so I decided to scrape all of those pages as well. I took the title and level from every single item and added it to the JSON file. I compared the titles from the original JSON file and the new JSON file, and matched the correct level to the titles.
+
+```js
+// scraping the rewritten WCAG guidelines
+import puppeteer from 'puppeteer';
+import { promises as fs } from 'fs';
+
+async function start() {
+	const browser = await puppeteer.launch({ headless: 'new' });
+	const page = await browser.newPage();
+	await page.goto('https://www.a11yproject.com/checklist/');
+
+	const data = await page.evaluate(() => {
+		const categories = Array.from(document.querySelectorAll('[data-checklist-category]'));
+
+		let wcagCategoryId = 1;
+		let wcagItemId = 1;
+
+		const extractItemData = async (item, wcagId, wcagCategoryId) => {
+			const description = item.querySelector('.c-checklist__title').innerHTML;
+
+			const detailButton = item.querySelector('.c-checklist__summary');
+			await detailButton.click();
+
+			const wcagLink = item.querySelector('.c-checklist__link');
+			const title = wcagLink ? wcagLink.textContent.replace(/^\d+\.\d+\.\d+\s*/, '') : null;
+			const tip_description = wcagLink ? item.querySelector('.c-checklist__description').innerHTML : null;
+			const ref_link = wcagLink ? wcagLink.href : null;
+
+			return {
+				wcag_item_id: wcagItemId++,
+				title: title,
+				description: description,
+				wcag_level: '',
+				ref_link: ref_link,
+				tip_description: tip_description,
+				parent_id: wcagCategoryId
+			};
+		};
+
+		const extractCategoryData = async (category) => {
+			const title = category.querySelector('.c-heading-large').textContent;
+			const descriptionElement = category.querySelector('.c-preface');
+			const description = descriptionElement ? descriptionElement.textContent : null;
+
+			const checklistItems = Array.from(category.querySelectorAll('.c-checklist'));
+
+			const items = await Promise.all(
+				checklistItems.map((item) => extractItemData(item, wcagCategoryId, wcagCategoryId))
+			);
+
+			return {
+				wcag_id: wcagCategoryId++,
+				title: title,
+				description: description,
+				items: items
+			};
+		};
+
+		return Promise.all(categories.map(extractCategoryData));
+	});
+
+	let wcagItemId = 1;
+	let wcagCategoryId = 1;
+
+	data.forEach((category) => {
+		category.wcag_id = wcagCategoryId++;
+
+		category.items.forEach((item) => {
+			item.wcag_item_id = wcagItemId++;
+			item.parent_id = category.wcag_id;
+		});
+	});
+
+	const dataJSON = JSON.stringify(data, null, 2);
+	await fs.writeFile('wcag.json', dataJSON);
+
+	await browser.close();
+}
+start();
+```
+
+```js
+// scraping the levels from the WCAG guidelines based on the previously scraped links
+import puppeteer from 'puppeteer';
+import fs from 'fs';
+
+function readWCAGFile() {
+	return new Promise((resolve, reject) => {
+		fs.readFile('wcag.json', 'utf8', (err, data) => {
+			if (err) {
+				reject(err);
+				return;
+			}
+
+			const jsonData = JSON.parse(data);
+
+			const wcagHrefs = [];
+
+			for (const element of jsonData) {
+				if (element.items) {
+					for (const item of element.items) {
+						if (item.ref_link) {
+							wcagHrefs.push(item.ref_link);
+						}
+					}
+				}
+			}
+
+			resolve(wcagHrefs);
+		});
+	});
+}
+
+readWCAGFile()
+	.then((wcagHrefs) => {
+		async function scrapeTextFromUrl(url) {
+			const browser = await puppeteer.launch({ headless: 'new' });
+			const page = await browser.newPage();
+			await page.goto(url);
+
+			const scrapedData = await page.evaluate(() => {
+				let elements = Array.from(document.querySelectorAll('.sctxt'));
+				if (elements.length === 0) {
+					const h1Element = document.querySelector('#main h1');
+					if (h1Element) {
+						const textContent = h1Element.textContent.trim();
+						const colonIndex = textContent.indexOf(':');
+						const titleWithLevel = textContent.substring(colonIndex + 1).trim();
+						const title = titleWithLevel.split('(')[0].trim();
+						const level = titleWithLevel
+							.match(/\(Level [A-Z]+\)/)[0]
+							.replace(/[()]/g, '')
+							.replace('Level ', '');
+						return [{ title, level }];
+					}
+					return [];
+				}
+
+				return elements.map((element) => {
+					const title = element.textContent
+						.split(':')[0]
+						.trim()
+						.replace(/^\d+\.\d+\.\d+ /, '');
+					const level = element.textContent
+						.match(/\(Level [A-Z]+\)/)[0]
+						.replace(/[()]/g, '')
+						.replace('Level ', '');
+					return { title, level };
+				});
+			});
+
+			await browser.close();
+			return scrapedData;
+		}
+
+		async function scrapeTextFromUrls(wcagHrefs) {
+			const scrapedDataList = [];
+
+			for (const url of wcagHrefs) {
+				const scrapedData = await scrapeTextFromUrl(url);
+				scrapedDataList.push(scrapedData);
+			}
+			return scrapedDataList;
+		}
+
+		scrapeTextFromUrls(wcagHrefs)
+			.then((scrapedDataList) => {
+				const jsonContent = JSON.stringify(scrapedDataList);
+				fs.writeFile('levels.json', jsonContent, 'utf8', (err) => {
+					if (err) {
+						console.error('Error writing to file:', err);
+					}
+				});
+			})
+			.catch((error) => {
+				console.error('Error:', error);
+			});
+	})
+	.catch((error) => {
+		console.error(error);
+	});
+```
+
+```js
+// matching the scraped levels with the scraped WCAG items
+import fs from 'fs';
+
+const dataFile = fs.readFileSync('wcag.json');
+const levelFile = fs.readFileSync('levels.json');
+
+const data = JSON.parse(dataFile);
+const levels = JSON.parse(levelFile);
+
+const titleToLevelMap = {};
+levels.forEach((item) => {
+	if (item.length > 0) {
+		const { title, level } = item[0];
+		titleToLevelMap[title] = level;
+	}
+});
+
+data.forEach((section) => {
+	section.items.forEach((item) => {
+		const { title } = item;
+		const level = titleToLevelMap[title];
+		item.wcag_level = level || 'A';
+	});
+});
+
+const updatedData = JSON.stringify(data, null, 2);
+
+fs.writeFileSync('data.json', updatedData);
+```
