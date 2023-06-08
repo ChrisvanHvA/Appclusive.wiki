@@ -22,6 +22,8 @@
 
 ### [Eva Zaadnoordijk](<Productbiografie Eva>)
 
+* [Week 1](<Eva-week-1>)
+
 ### [😼Laurens Duin](<Productbiografie Laurens>)
 
 * [Week 1](<Productbiografie Laurens#week-1>)
