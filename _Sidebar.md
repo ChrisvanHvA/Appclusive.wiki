@@ -14,6 +14,7 @@
 
 ## Weekly reflection 
 * [Reflection - Week 1](<Weekly reflection 1 Kickoff>)
+* [Reflection - Week 2](<Weekly reflection 1 Kickoff>)
 
 
 ## Product biography
