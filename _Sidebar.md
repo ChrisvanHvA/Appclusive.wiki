@@ -31,6 +31,9 @@
 
 ### [Maijla Ikiz](<Productbiografie Maijla>)
 
+* [Week 1](<mayla-week-1>)
+* [Week 2](<mayla-week-2>)
+
 ### [Nina Vens](<Productbiografie Nina>)
 
 * [Week 1](<nina-week-1>)

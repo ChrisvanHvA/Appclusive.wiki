@@ -9,8 +9,8 @@ Throughout the project I will be documenting my progress here:
 ---
 
 ## 🗂️ Quick navigation
-* [Week 1](<mayla-week-1.md>)
-* [Week 2](<mayla-week-2.md>)
+* [Week 1](<mayla-week-1>)
+* [Week 2](<mayla-week-2>)
 
 
 
