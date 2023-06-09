@@ -2,6 +2,8 @@ In the Meesterproef you work several weeks on a project, in which you work with 
 
 > “How can I use a digital interactive product to motivate UX designers and support organisations to make apps accessible to people with a (visual) disability, so that the threshold for designers to apply digital accessibility is lowered?”
 
+Appclusive is an all-in-one web tool designed specifically for UX designers and organizations, aiming to simplify and expedite the process of implementing digital accessibility in their projects. By providing a checklist based on the Web Content Accessibility Guidelines (WCAG) and offering additional valuable tips, this tool assists designers in seamlessly integrating digital accessibility throughout their projects. With Appclusive, designers can access comprehensive information about WCAG guidelines and other useful tips in a centralized location, eliminating the need for time-consuming searches.
+
 ---
 
 * [Week 1 [30/05 - 02/06]](<nina-week-1>)
