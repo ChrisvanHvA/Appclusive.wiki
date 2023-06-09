@@ -221,7 +221,7 @@ fs.writeFileSync('data.json', updatedData);
 
 ---
 
-This week, I made also set up Passport.js for authentication. Initially, I began by working with a static JSON file to handle user data. When the connection with the database was implemented into our project, I updated the code to integrate our database for a more dynamic and scalable solution. See the full Passport.js configuration file [here]().
+This week, I also set up Passport.js for authentication. Initially, I began by working with a static JSON file to handle user data. When the connection with the database was implemented into our project, I updated the code to integrate our database for a more dynamic and scalable solution. See the full Passport.js configuration file [here]().
 
 During the process, I implemented Passport's serialization and deserialization methods to manage user sessions. I also created two authentication strategies: 'local-signup' for user registration and 'local-login' for user login. These strategies utilize the LocalStrategy from Passport.js and handle the validation and authentication processes.
 
