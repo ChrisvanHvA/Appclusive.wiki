@@ -1,4 +1,4 @@
-For the content of our site, an API would be provided to us. But for some reason we never got the link of that API, so we decided to take matters into our own hands. We found a [website](https://www.a11yproject.com/checklist/) that has rewritten the WCAG guidelines into a more understandble version and decided to scrape the website.
+For the content of our site, an API would be provided to us. But for some reason we got the link of that API very late, so we decided to take matters into our own hands. We found a [website](https://www.a11yproject.com/checklist/) that has rewritten the WCAG guidelines into a more understandble version and decided to scrape the website.
 
 I'd personally never tried webscraping before but it sounded interesting so I decided to give it a go. I followed the [tutorial: 'Web Scraping with Puppeteer & Node.js'](https://www.youtube.com/watch?v=lgyszZhAZOI), and quickly realised that it wasn't as difficult as I thought it would be. The tutorial gave me enough information to get started, and I was able to start playing around. 
 
@@ -251,3 +251,11 @@ if (password !== confirmPassword) {
 }
 ```
 Overall, setting up Passport.js and integrating it into our project was a significant accomplishment this week. This implementation provides a reliable authentication solution and enhances the security of our application.
+
+---
+
+## Reflection
+
+This week has been quite eventful as I made notable progress on our project. One of the main tasks was to obtain the necessary content for our website, which was supposed to be provided through an API. Unfortunately, we received the API link very late and weren't exactly happy with its contents, so we decided to take matters into our own hands. In addition to web scraping, I also worked on implementing authentication using Passport.js. Something I'd done once before in a different project, but didn't really know a lot about.  
+
+Overall, this week was quite productive. I managed to overcome the challenge of obtaining content without the API by implementing web scraping techniques. Additionally, I made significant progress in implementing authentication using Passport.js, ensuring the security of our application. These accomplishments contribute to the overall success of our project and bring us closer to our goals.
