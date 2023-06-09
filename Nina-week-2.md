@@ -1,4 +1,4 @@
-For the content of our site, an API would be provided to us. But for some reason we never got the link of that API, so we decided to take matters into our own hands. We found a [website](https://www.a11yproject.com/checklist/) that has rewritten the WCAG guidelines into a more understandble version and decided to scrape the website.
+For the content of our site, an API would be provided to us. But for some reason we got the link of that API very late, so we decided to take matters into our own hands. We found a [website](https://www.a11yproject.com/checklist/) that has rewritten the WCAG guidelines into a more understandble version and decided to scrape the website.
 
 I'd personally never tried webscraping before but it sounded interesting so I decided to give it a go. I followed the [tutorial: 'Web Scraping with Puppeteer & Node.js'](https://www.youtube.com/watch?v=lgyszZhAZOI), and quickly realised that it wasn't as difficult as I thought it would be. The tutorial gave me enough information to get started, and I was able to start playing around. 
 
@@ -218,3 +218,44 @@ const updatedData = JSON.stringify(data, null, 2);
 
 fs.writeFileSync('data.json', updatedData);
 ```
+
+---
+
+This week, I also set up Passport.js for authentication. Initially, I began by working with a static JSON file to handle user data. When the connection with the database was implemented into our project, I updated the code to integrate our database for a more dynamic and scalable solution. See the full Passport.js configuration file [here]().
+
+During the process, I implemented Passport's serialization and deserialization methods to manage user sessions. I also created two authentication strategies: 'local-signup' for user registration and 'local-login' for user login. These strategies utilize the LocalStrategy from Passport.js and handle the validation and authentication processes.
+
+I implemented bcrypt, a powerful library for secure password hashing. Password security is of utmost importance, and bcrypt provides a reliable and industry-standard solution to protect user passwords. In our code, I utilized bcrypt to securely hash user passwords before storing them in our database. By incorporating bcrypt's hashing algorithm, we can effectively protect sensitive user information.
+
+```js
+const generateHash = async (password) => {
+    const saltRounds = 10;
+    const hash = await bcrypt.hash(password, saltRounds);
+    return hash;
+};
+
+const validPassword = async (password, hashedPassword) => {
+    return await bcrypt.compare(password, hashedPassword);
+};
+```
+
+I implemented the Connect-Flash middleware into our project to enhance the user experience by providing informative flash messages. Connect-Flash is a popular middleware that allows us to temporarily store and display messages across requests. I incorporated flash messages into the Passport.js authentication strategies, ensuring that the appropriate flash messages were displayed based on the outcome of the authentication process. This immediate feedback greatly improves the user experience by providing clear and concise messages that guide users through the registration and login processes.
+
+```js
+if (password !== confirmPassword) {
+    return done(
+        null,
+        false,
+        req.flash('registerMsg', 'Passwords do not match..')
+    );
+}
+```
+Overall, setting up Passport.js and integrating it into our project was a significant accomplishment this week. This implementation provides a reliable authentication solution and enhances the security of our application.
+
+---
+
+## Reflection
+
+This week has been quite eventful as I made notable progress on our project. One of the main tasks was to obtain the necessary content for our website, which was supposed to be provided through an API. Unfortunately, we received the API link very late and weren't exactly happy with its contents, so we decided to take matters into our own hands. In addition to web scraping, I also worked on implementing authentication using Passport.js. Something I'd done once before in a different project, but didn't really know a lot about.  
+
+Overall, this week was quite productive. I managed to overcome the challenge of obtaining content without the API by implementing web scraping techniques. Additionally, I made significant progress in implementing authentication using Passport.js, ensuring the security of our application. These accomplishments contribute to the overall success of our project and bring us closer to our goals.
