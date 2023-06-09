@@ -1,3 +1,5 @@
+Monday - Friday 4th of June - 9th of June 2023.
+
 In the second week of our final assignment of the minor Web design & development we focused on developing the designs into static pages and slowly integrate the functionalities.
 
 Although we haven't fully finalized the designs for mobile, we do have a very strong foundation to work from and know which features will definitely make it into our final prototype.  
