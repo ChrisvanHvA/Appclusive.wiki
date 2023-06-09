@@ -37,4 +37,5 @@
 
 ### [Sasja Koning](<Productbiografie Sasja>)
 
-* [Week 1](<sasja-week-1>)
+* [Week 1](<Sasja-week-1>)
+* [Week 2](<Sasja-week-2>)
