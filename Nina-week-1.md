@@ -1,9 +1,3 @@
-This week was the start of the 'Meesterproef'. In the Meesterproef you work several weeks on a project, in which you work with an outside client. I will be working together with Laurens Duin, Maijla Ikiz, Sasja Koning, Chris Gabriel III and Eva Zaadnoordijk on a project called 'Appclusive'. The design challenge sounds as follows:
-
-> “How can I use a digital interactive product to motivate UX designers and support organisations to make apps accessible to people with a (visual) disability, so that the threshold for designers to apply digital accessibility is lowered?”
-
----
-
 To kick off the project, we had a meeting with our client, during which she shared her prototype and vision for the product. This initial interaction provided us with valuable insights, which we used to create a comprehensive plan and establish a framework for our project. We set up a Github repository, complete with a project board, issues tracker, and a wiki, to streamline our development process.
 
 One aspect we noticed was that our client had a well-defined desktop design, but the mobile design was still missing. Taking the initiative, I took on the task of translating the existing desktop design into a mobile format.
