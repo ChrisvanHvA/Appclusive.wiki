@@ -218,3 +218,36 @@ const updatedData = JSON.stringify(data, null, 2);
 
 fs.writeFileSync('data.json', updatedData);
 ```
+
+---
+
+This week, I made also set up Passport.js for authentication. Initially, I began by working with a static JSON file to handle user data. When the connection with the database was implemented into our project, I updated the code to integrate our database for a more dynamic and scalable solution. See the full Passport.js configuration file [here]().
+
+During the process, I implemented Passport's serialization and deserialization methods to manage user sessions. I also created two authentication strategies: 'local-signup' for user registration and 'local-login' for user login. These strategies utilize the LocalStrategy from Passport.js and handle the validation and authentication processes.
+
+I implemented bcrypt, a powerful library for secure password hashing. Password security is of utmost importance, and bcrypt provides a reliable and industry-standard solution to protect user passwords. In our code, I utilized bcrypt to securely hash user passwords before storing them in our database. By incorporating bcrypt's hashing algorithm, we can effectively protect sensitive user information.
+
+```js
+const generateHash = async (password) => {
+    const saltRounds = 10;
+    const hash = await bcrypt.hash(password, saltRounds);
+    return hash;
+};
+
+const validPassword = async (password, hashedPassword) => {
+    return await bcrypt.compare(password, hashedPassword);
+};
+```
+
+I implemented the Connect-Flash middleware into our project to enhance the user experience by providing informative flash messages. Connect-Flash is a popular middleware that allows us to temporarily store and display messages across requests. I incorporated flash messages into the Passport.js authentication strategies, ensuring that the appropriate flash messages were displayed based on the outcome of the authentication process. This immediate feedback greatly improves the user experience by providing clear and concise messages that guide users through the registration and login processes.
+
+```js
+if (password !== confirmPassword) {
+    return done(
+        null,
+        false,
+        req.flash('registerMsg', 'Passwords do not match..')
+    );
+}
+```
+Overall, setting up Passport.js and integrating it into our project was a significant accomplishment this week. This implementation provides a reliable authentication solution and enhances the security of our application.
