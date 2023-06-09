@@ -13,8 +13,8 @@
 * [✂️Breakdown]()
 
 ## Weekly reflection 
-* [Reflection - Week 1](<Weekly reflection 1 Kickoff>)
-* [Reflection - Week 2](<Weekly reflection 1 Kickoff>)
+* [Reflection - Week 1](<Reflection Week 1>)
+* [Reflection - Week 2](<Reflection Week 2>)
 
 
 ## Product biography
