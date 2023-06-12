@@ -1,25 +1,13 @@
-- [Week 1](#week-1)
-- [Week 2](#week-2)
+In the Meesterproef you work several weeks on a project, in which you work with an outside client. I will be working together with Laurens Duin, Maijla Ikiz, Sasja Koning, Chris Gabriel III and Eva Zaadnoordijk on a project called 'Appclusive'. The design challenge sounds as follows:
 
-## Week 1
+In the Meesterproef final assignment, you work on a project for an external client. I will be working on this project together with Nina Vens, Maijla Ikiz, Sasja Koning, Chris Gabriel III and Eva Zaadnoordijk.The project we chose is called Appclusive. The design challenge is as follows:
 
-> 30-05-2023 - 02-02-2023
+> “How can I use a digital interactive product to motivate UX designers and support organisations to make apps accessible to people with a (visual) disability, so that the threshold for designers to apply digital accessibility is lowered?”
 
-The first week of the Appclusive Meesterproef project was all about setting up the project and our workflow. After our initial meeting with Sanne (client), we decided that rather than work in two groups of three, we would work in one big group of six. We decided to work in one bigger group so rather than we create two very similar prototypes, we could deliver one completely functional product. Since this is a project with a team of six people, we spent the first few days setting up our repo, discussing coding standards and choosing our worktools.
+Appclusive is a web tool designed for UX designers and organizations. The goal of Appclusive is to simplify the process of implementing digital accessibility. By providing a readable version of the WCAG accessibility guidelines and offering tips on how to implement / test these guidelines, this tool helps designers in applying digital accessibility throughout their projects.
 
-After our initial setup was completed, I went work on the "project card component". This card shows the overall status of a project and will often be displayed in a list with other project cards. Because this card may be used in other places on the website, we decided it should be a Handlebars component, rather than be hardcoded on a singular page. All data on the card is dynamically generated from some dummy data. The appearance of the card may change at a later stage of the project because part of the team is working on a complete redesign of the site. Below is a picture of what the component currently looks like.
+## Weekly process
 
-<p align="center">
-	<img src="images-laurens/s1-project-card.png" alt="project card">
-</p>
-
-## Week 2
-
-> 05-06-2023 - 09-06-2023
-
-In week 2, I started working on the mobile version of the navigation. The mobile nav is a header with some more colorful / playful styling. This is done to simulate a more "appy" look and feel. The mobile and desktop version of the nav are two seperate HTML containers built into a singular handlebars component. This is done so any page that has the desktop navigation, also has the mobile navigation. Both navigations are conditionally shown using css `max-width` breakpoints. Below is a picture of what the mobile navigation currently looks like. Note that the colors are not final and will change in the future.
-
-<p align="center">
-	<!-- todo: normaal plaatje zonder pis -->
-	<img src="images-laurens/s2-mobile-nav.png" alt="mobile navigation header">
-</p>
+- [Week 1](<Laurens week 1>)
+- [Week 2](<Laurens week 2>)
+- [Week 3](<Laurens week 3>)
