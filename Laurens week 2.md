@@ -3,8 +3,8 @@
 In week 2, I started working on the mobile version of the navigation. The mobile nav is a header with some more colorful / playful styling. This is done to simulate a more "appy" look and feel. The mobile and desktop version of the nav are two seperate HTML containers built into a singular handlebars component. This is done so any page that has the desktop navigation, also has the mobile navigation. Both navigations are conditionally shown using css `max-width` breakpoints. Below is a picture of what the mobile navigation currently looks like. Note that the colors are not final and will change in the future.
 
 <p align="center">
-	<!-- todo: normaal plaatje zonder pis -->
 	<img src="images-laurens/s2-mobile-nav.png" alt="mobile navigation header">
+	Note: some changes were made to the mobile nav by others
 </p>
 
 After this, I realized our pages were coming together nicely, but lacked some interaction. To add more interactivity to our pages, I wrote a middleware script which manages which javascript file gets loaded per page. So rather than having all javascript loaded on all pages, smaller modules can be loaded as needed on a per page basis. Below is some of this code.
