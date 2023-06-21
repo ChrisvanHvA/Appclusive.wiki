@@ -30,7 +30,11 @@
 
 ### [😼Laurens Duin](<Productbiografie Laurens>)
 
-* [Week 1](<Productbiografie Laurens#week-1>)
+* [Week 1](<Laurens week 1>)
+* [Week 2](<Laurens week 2>)
+* [Week 3](<Laurens week 3>)
+* [Week 4](<Laurens week 4>)
+* [Week 5](<Laurens week 5>)
 
 ### [Maijla Ikiz](<Productbiografie Maijla>)
 
