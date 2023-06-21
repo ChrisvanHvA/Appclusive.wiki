@@ -25,8 +25,8 @@
 
 * [Week 1](<Eva-week-1>)
 * [Week 2](<Eva-week-2>)
-* [Week 1](<Eva-week-3>)
-* [Week 2](<Eva-week-4>)
+* [Week 3](<Eva-week-3>)
+* [Week 4](<Eva-week-4>)
 
 ### [😼Laurens Duin](<Productbiografie Laurens>)
 
