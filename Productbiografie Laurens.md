@@ -12,3 +12,4 @@ Appclusive is a web tool designed for UX designers and organizations. The goal o
 - [Week 2](<Laurens week 2>)
 - [Week 3](<Laurens week 3>)
 - [Week 4](<Laurens week 4>)
+- [Week 5](<Laurens week 5>)
