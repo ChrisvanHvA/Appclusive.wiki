@@ -11,3 +11,12 @@ Inside of the checklist page within a category, it was at least clear to Robert 
 The day after the test, we rewatched the test and discussed our plan of action. We started by creating issues according to the MoSCoW method. After our issues were made and assigned, we got back to our regular workflow of designing and coding the website. I went to work on fixing some of the bigger bugs Robert Jan encountered during our test. After these bugs were solved (which took some time), Maijla helped me implement a smaller feature we had planned for a while. When loading a checklist, checked items now get sorted to the bottom of the list. This way, you can easily see what you still need to do.
 
 Later on in the week, I did a check on the accessibility of our own project. To keep track of what stuff I had checked, I used this handy website called Appclusive. After changing some focus and hover states and changing some of the colors here and there, I also updated the sidebar which shows a project's stats and other other metadata. Previously, on mobile, this sidebar was toggled by a button using Javascript. I modified the sidebar so it would be toggled by a checkbox instead. This way, the sidebar is still accessible when Javascript is disabled.
+
+The rest of this week was dedicated to fixing and finetuning a lot of issues we've had on our todo list for a while now. I discussed the current tab order of certain elements with my team and we decided to change some of it, meaning a small restructuring of the HTML and some CSS to make it visually look the same as before.
+
+### Code review
+
+I had this week's code review with Justus, together with Sasja. We mostly discussed what our current focus in the project lies on and if we would have enough time to reach all our goals. After this meeting, we adjusted some our set goals. We've decided to add one more feature to our project, which is adding users to a project. This way, you can work together with other people on a project and share your progress. If we have more time after adding this feature, we'd also like to add assigning tasks to users. However, we'd rather have a finished project with less features than a project with a lot of unfinished features.
+
+
+On Friday, Sanne visited us at the Theo Thijssen Huis, to give feedback and to check out our little working space :3.
