@@ -19,4 +19,11 @@ The rest of this week was dedicated to fixing and finetuning a lot of issues we'
 I had this week's code review with Justus, together with Sasja. We mostly discussed what our current focus in the project lies on and if we would have enough time to reach all our goals. After this meeting, we adjusted some our set goals. We've decided to add one more feature to our project, which is adding users to a project. This way, you can work together with other people on a project and share your progress. If we have more time after adding this feature, we'd also like to add assigning tasks to users. However, we'd rather have a finished project with less features than a project with a lot of unfinished features.
 
 
-On Friday, Sanne visited us at the Theo Thijssen Huis, to give feedback and to check out our little working space :3.
+On Friday, Sanne visited us at the Theo Thijssen Huis, to give feedback and to check out our little working space :3. We had a short but sweet meeting in which we showcased our progress. Overall we had made steady progress. A big change we made since our last meeting was a simplification of the desktop sidebar. We wanted to have a few options to always be accessible, but the current sidebar was just way too big. Our new sidebar initially shows a few quick actions with icons. On hover, the sidebar expands and shows the full sidebar with labels. Sanne quite liked this because it was a good balance between accessibility and simplicity.
+
+<p align="center">
+	<img src="images-laurens/s4-sidebar.png" alt="sidebar with icons">
+	<img src="images-laurens/s4-sidebar-expanded.png" alt="expanded sidebar with icons and labels">
+</p>
+
+Furthermore, Sanne helped us find some smaller bugs / interactions that weren't completely how they should be. We squashed out these bugs the same day so we could start the next week completely fresh.
