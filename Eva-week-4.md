@@ -5,6 +5,7 @@
 On Monday we went to the design-agency Eend with the whole group. We set up some questions and made a plan for user testing. We also made sure our application worked and put everything we wanted to test on the main branch. Chris drove us all the way to Utrecht! We first got to talk about our app and some things about the topic accessibility on the web. We asked some questions and then got to the testing. During the testing, we received some valuable feedback and got some tips on how to improve our app. We have recorded and documented everything, so we can look into it the following day.
 
 <p align="center">
+    <img src="images-eva/usertestingateend.png" alt="testing at Eend">
 	<img src="images-eva/bereal.jpeg" alt="In de ford focus">
 </p>
 
