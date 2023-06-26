@@ -1,0 +1,3 @@
+> 26-06-2023 - 30-06-2023
+
+This week, we started out as planned the previous Friday. Me and Maijla first started working on functionality to assign users to specific checklists. To achieve this, we needed quite a lot more code than I had imagined beforehand. A large part of this code was making sure that the information from the database was correctly displayed on the client. We ended up using some client side Javascript to make the "assign modal" data dynamic per checklist item. Otherwise we'd need a seperate dialog for each checklist item, which we thought was too much overhead for a non core functionality.
