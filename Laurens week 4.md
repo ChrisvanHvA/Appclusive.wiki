@@ -12,7 +12,7 @@ The day after the test, we rewatched the test and discussed our plan of action. 
 
 Later on in the week, I did a check on the accessibility of our own project. To keep track of what stuff I had checked, I used this handy website called Appclusive. After changing some focus and hover states and changing some of the colors here and there, I also updated the sidebar which shows a project's stats and other other metadata. Previously, on mobile, this sidebar was toggled by a button using Javascript. I modified the sidebar so it would be toggled by a checkbox instead. This way, the sidebar is still accessible when Javascript is disabled.
 
-The rest of this week was dedicated to fixing and finetuning a lot of issues we've had on our todo list for a while now. I discussed the current tab order of certain elements with my team and we decided to change some of it, meaning a small restructuring of the HTML and some CSS to make it visually look the same as before.
+<!-- The rest of this week was dedicated to fixing and finetuning a lot of issues we've had on our todo list for a while now. I discussed the current tab order of certain elements with my team and we decided to change some of it, meaning a small restructuring of the HTML and some CSS to make it visually look the same as before. -->
 
 ### Code review
 
@@ -27,3 +27,48 @@ On Friday, Sanne visited us at the Theo Thijssen Huis, to give feedback and to c
 </p>
 
 Furthermore, Sanne helped us find some smaller bugs / interactions that weren't completely how they should be. We squashed out these bugs the same day so we could start the next week completely fresh.
+
+After this meeting with Sanne, with rejuvenated energy, we decided to add our single last "big" feature; adding users to a project. Since a lot of the database structure for this feature already exists, it was mostly a matter of connecting the dots. First, I ~~wrote~~ copied a plpgsql function which generates a unique project invite code for each project. This is done in the database rather than the server because it's much easier to avoid duplicates this way. Below is the function.
+
+```sql
+DECLARE
+  characters TEXT := 'ABCDEFGHIJKLMNPQRSTUVWXYZ123456789';
+  bytes BYTEA := gen_random_bytes(6);
+  l INT := length(characters);
+  i INT := 0;
+  output TEXT := '';
+BEGIN
+  WHILE i < 6 LOOP
+    output := output || substr(characters, get_byte(bytes, i) % l + 1, 1);
+    i := i + 1;
+  END LOOP;
+  RETURN output;
+END;
+```
+
+This generated code then gets stored inside a new column within our projects table. The code can be used to join a project. I also wrote a quick little middleware which checks if a user has access to a project.
+
+```js
+import { findRoute } from '../helpers/findRoute.js';
+import projectUserModel from '../models/projectUserModel.js';
+
+const ProjectUserModel = new projectUserModel();
+
+const hasAccessToProject = async (req, res, next) => {
+    const match = await findRoute(req.originalUrl);
+	const projectIdIndex = match.paramNames.indexOf('projectId');
+	const projectId = match.paramValues[projectIdIndex];
+
+	if (!projectId) {
+		return next();
+	}
+
+
+	const user = res.locals.user;
+	const hasAccess = await ProjectUserModel.hasAccessToProject(projectId, user?.user_id);
+
+	return hasAccess ? next() : res.redirect('/not-found');
+}
+
+export { hasAccessToProject };
+```
