@@ -20,6 +20,10 @@
 ## Product biography
 
 ### [Chris Gabriel III](<Productbiografie Chris>)
+* [Week 1](<Chris-week-1>)
+* [Week 2](<Chris-week-2>)
+* [Week 3](<Chris-week-3>)
+* [Week 4](<Chris-week-4>)
 
 ### [Eva Zaadnoordijk](<Productbiografie Eva>)
 
