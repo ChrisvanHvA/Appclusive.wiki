@@ -14,6 +14,7 @@ We started this project off with a brief meeting with Sanne Duinker, a former st
 
 I started off by creating a GitHub repository and sharing it with my teammates. we swiftly created a structure and assigned one person as our git master, the Amsterdam University of Applied Sciences
 ![readme image](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/09d499c5-65f5-476a-8086-0ecb855adcce)
+
 we made a readme file that briefly describes the project and started writing issues.
 
 
@@ -29,6 +30,11 @@ Our firsts designs were very true to the desktop designs, which worked well for 
 
 I made a start on the sidebar that can be seen inside projects and tracks how far you are with applying inclusivity.
 ![sidebar example](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/15432ef5-4ccc-4376-9440-40466ecbc82d)
-the sidebar was created as a partial, we were also not sure which language we would use but later one we decided to make our project english.
+
+the sidebar was created as a partial, we were also not sure which language we would use but later one we decided to make our project English.
+
+On Friday we had a meeting with our client, i created a template that we could use for making PowerPoint presentations, the first presentation that I made [can be seen here](!https://docs.google.com/presentation/d/1PbL8ub3LNOt1weBv_s-MPCfNDciXJkIsJFtAhUU6a2Q/edit#slide=id.g1f9b413b213_0_5)
+
+For next week, it is important that we finalize the mobile designs and have a finished page to show at our next meeting on Friday, once the designs are completed we can put our full strength into developing which will increase our chances to add a ton of neat features and also a bit of nonsense.
 
 
