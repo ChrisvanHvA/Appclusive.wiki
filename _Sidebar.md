@@ -50,3 +50,5 @@
 
 * [Week 1](<Sasja-week-1>)
 * [Week 2](<Sasja-week-2>)
+* [Week 3](<Sasja-week-3>)
+* [Week 4](<Sasja-week-4>)
