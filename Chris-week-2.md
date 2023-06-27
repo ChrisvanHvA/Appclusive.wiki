@@ -19,7 +19,7 @@ I started creating more designs in Figma:
 ![walkthrough image](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/f4dd53b4-4af1-47ad-ac13-e467960a9e2e)
 we also weren't completely satisfied with our header so I made some more designs for it, the goal is to land on a design that removes the need for a taskbar and either hides the features behind a menu or places them in a convenient spot.
 
-![redesign headers(https://github.com/ChrisvanHvA/Appclusive/assets/90341211/727133cd-f0d4-44d2-a300-4c141735c996)
+![redesign headers](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/727133cd-f0d4-44d2-a300-4c141735c996)
 
 After a while of designing I got the idea to add a guide dog to empty states that can assist users in their first time using the application and potentially make errors look friendlier.
 his name is Clue.
