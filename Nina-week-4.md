@@ -66,7 +66,7 @@ The rest of the week was all about improving and adding to our prototype. I star
 ```
 ```js
 // hbs helper
-filterTasksByLevel: function (tasks, level) {
+filterTasksByLevel: (tasks, level) => {
     return tasks.filter(task => task.wcag_level === level);
 }
 ```
