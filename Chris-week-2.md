@@ -39,7 +39,8 @@ his name is Clue.
 
 ## Coding
 We needed a page that shows the categories so I started developing the categories page, it consisted out of elements with text that will be pulled from the API and a loading bar that shows your progress on a certain category. 
-Categorizing elements in an application is of utmost importance as it provides structure, organization, and ease of use for users.
+Categorizing elements in an application is of utmost importance as it provides structure, organization, and ease of use for users. 
+
 ![categories](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/041a84a0-3f83-4c7d-ba4a-3da433d8c883)
 
 ## Reflection
