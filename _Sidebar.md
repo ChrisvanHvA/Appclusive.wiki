@@ -53,6 +53,7 @@
 * [Week 3](<nina-week-3>)
 * [Week 4](<nina-week-4>)
 * [Week 5](<nina-week-5>)
+* [Reflection](<nina-reflection>)
 
 ### [Sasja Koning](<Productbiografie Sasja>)
 
