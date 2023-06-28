@@ -19,7 +19,8 @@ I started off by creating a GitHub repository and sharing it with my teammates. 
 we made a readme file that briefly describes the project and started writing issues.
 
 
-## Mobile design
+### Mobile design
+
 My first task was to help create a mobile design, because the project didn't have any designs for mobile yet. 
 Our mobile designs for Appclusive should be inclusive and follow all the designs principles whilst remaining  aesthetically pleasing, which turned out to be quite challenging.
 
@@ -27,7 +28,7 @@ Our mobile designs for Appclusive should be inclusive and follow all the designs
 
 Our firsts designs were very true to the desktop designs, which worked well for consistency, but most of our teammates weren't entirely pleased by the new designs, one of our teammates came up with a new design that she would present to our client on Friday and ask for approval to incorporate into the project. 
 
-## Coding
+### Coding
 
 I made a start on the sidebar that can be seen inside projects and tracks how far you are with applying inclusivity.
 ![sidebar example](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/15432ef5-4ccc-4376-9440-40466ecbc82d)
