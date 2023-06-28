@@ -254,6 +254,90 @@ Overall, setting up Passport.js and integrating it into our project was a signif
 
 ---
 
+To make the authentication flow complete, I also added the ability to update your password and the possibility to set a new password if you've forgotten your old one. 
+
+For the possibility to set a new password, I used `jsonwebtoken` (to create a link (available for 15min.) for the user so that they can set a new password) and `nodemailer` (to actually send an email with the link to the user).
+
+```js
+import dotenv from 'dotenv';
+dotenv.config();
+
+import express from 'express';
+import UserModel from '../models/userModel.js';
+import jwt from 'jsonwebtoken';
+import nodemailer from 'nodemailer';
+
+const router = express.Router();
+const userModel = new UserModel();
+
+const JWT_SECRET = process.env.JWT_SECRET;
+
+const transporter = nodemailer.createTransport({
+    service: process.env.MAILER_SERVICE,
+    auth: {
+        user: process.env.MAILER_MAIL,
+        pass: process.env.MAILER_PASS,
+    },
+});
+
+router.get('/', (req, res, next) => {
+    res.render('forgotPassword', { noNav: true });
+});
+
+router.post('/', async (req, res, next) => {
+    const { email } = req.body;
+
+    try {
+        const user = await userModel.getUserByEmail(email);
+
+        if (!user) {
+            res.render('forgotPassword', {
+                noNav: true,
+                message: 'User not found',
+            });
+            return;
+        }
+
+        const secret = JWT_SECRET + user.password;
+        const payload = {
+            email: user.email_address,
+            id: user.user_id,
+        };
+        const token = jwt.sign(payload, secret, { expiresIn: '15m' });
+        const link = `http://localhost:5500/reset-password/${user.user_id}/${token}`;
+
+        const mailOptions = {
+            from: process.env.MAILER_MAIL,
+            to: user.email_address,
+            subject: 'Appclusive: password reset',
+            text: `Click the link (expires in 15m) to reset your password: ${link}`,
+        };
+
+        transporter.sendMail(mailOptions, (error, info) => {
+            if (error) {
+                console.log(error);
+                res.render('forgotPassword', {
+                    noNav: true,
+                    message: 'Error sending password reset email',
+                });
+            } else {
+                console.log('Email sent:', info.response);
+                res.render('forgotPassword', {
+                    noNav: true,
+                    message: 'Password reset link has been sent to your email',
+                });
+            }
+        });
+    } catch (error) {
+        console.log(error);
+    }
+});
+
+export default router;
+```
+
+---
+
 ## Reflection
 
 This week has been quite eventful as I made notable progress on our project. One of the main tasks was to obtain the necessary content for our website, which was supposed to be provided through an API. Unfortunately, we received the API link very late and weren't exactly happy with its contents, so we decided to take matters into our own hands. In addition to web scraping, I also worked on implementing authentication using Passport.js. Something I'd done once before in a different project, but didn't really know a lot about.  
