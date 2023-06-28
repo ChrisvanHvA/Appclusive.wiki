@@ -177,7 +177,14 @@ async updateProfilePic(user_id, profile_pic) {
 
 ## Code review
 
+At the end of the week I had a code review with Justus. Once again I didn't necessarily had any questions, but thought it was a good idea to get someone else’s opinion on the project. We mainly talked about working in a group and how you should divide and break up tasks.
 
 ---
 
 ## Reflection
+
+This week was productive and focused on improving our prototype. We conducted a user test at Eend, which provided valuable insights into real-world accessibility scenarios. The test went well, and we received feedback on minor bugs and unfinished features. We reviewed the session and created a plan of action using the MoSCoW method.
+
+I worked on styling the project creation page and addressed feedback by grouping checklist categories based on project phases. I also improved the clarity of WCAG levels in checklist items using Handlebars. Additionally, I updated the project settings page to allow users to modify project information and added the option to delete projects. Lastly, I implemented the ability to upload profile pictures using multer.
+
+I had a code review session with Justus to discuss teamwork and task division. It was a valuable discussion that emphasized the importance of collaboration. Overall, it was a productive week, and I look forward to further progress.
