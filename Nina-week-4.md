@@ -12,4 +12,61 @@ The day following the test, we reviewed the recorded session and held a discussi
 
 ---
 
-The rest of the week was all about improving and adding to our prototype. I started with the styling of the project creation page. The functionality was already their but their wasn't much styling added. After that I worked on a piece of feedback Robert-Jan gave. It wasn't very clear what WCAG levels the checklist items were. Mainly because the different levels were all over the place (not grouped by each level), it also was a bit confusing if a checklist category didn't contain all levels.
+The rest of the week was all about improving and adding to our prototype. I started with the styling of the project creation page. The functionality was already their but their wasn't much styling added. After that I worked on a piece of feedback Robert-Jan gave. It wasn't very clear what WCAG levels the checklist items were. Mainly because the different levels were all over the place (not grouped by each level), it also was a bit confusing if a checklist category didn't contain all levels. To solve this problem I wrote something in Handlebars that checks the WCAG level of the project, and then displays all of the corresponding items (if there are no items) for each level under the correct heading. I wrote a Handlebars helper that filters the items per level.
+
+```handlebars
+<section class="checklist">
+    <ol>
+        <li>
+            <h4>Level A</h4>
+            <ul>
+                {{#each (filterTasksByLevel tasks "A")}}
+                    <li class="checklist__item">
+                        {{> listItem isAdmin=../isAdmin pid=../project.project_id checklist=this}}
+                    </li>
+                {{/each}}
+            </ul>
+        </li>
+        
+        {{#if (ne project.wcag_level "A")}}
+            <li>
+                <h4>Level AA</h4>
+                <ul>
+                    {{#each (filterTasksByLevel tasks "AA")}}
+                        <li class="checklist__item">
+                            {{> listItem isAdmin=../isAdmin pid=../project.project_id checklist=this}}
+                        </li>
+                    {{else}}
+                        <li>
+                            <p>No tasks found for Level AA</p>
+                        </li>
+                    {{/each}}
+                </ul>
+            </li>
+        {{/if}}
+
+        {{#if (eq project.wcag_level "AAA")}}
+            <li>
+                <h4>Level AAA</h4>
+                <ul>
+                    {{#each (filterTasksByLevel tasks "AAA")}}
+                        <li class="checklist__item">
+                            {{> listItem isAdmin=../isAdmin pid=../project.project_id checklist=this}}
+                        </li>
+                    {{else}}
+                        <li>
+                            <p>No tasks found for Level AAA</p>
+                        </li>
+                    {{/each}}
+                </ul>
+            </li>
+        {{/if}}
+    </ol>
+</section>
+```
+```js
+// hbs helper
+filterTasksByLevel: function (tasks, level) {
+    return tasks.filter(task => task.wcag_level === level);
+}
+```
