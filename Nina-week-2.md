@@ -256,7 +256,7 @@ Overall, setting up Passport.js and integrating it into our project was a signif
 
 To make the authentication flow complete, I also added the ability to update your password and the possibility to set a new password if you've forgotten your old one. 
 
-For the possibility to set a new password, I used `jsonwebtoken` (to create a link (available for 15min.) for the user so that they can set a new password) and `nodemailer` (to actually send an email with the link to the user).
+For the possibility to set a new password, I used `jsonwebtoken` (to create a link (available for 15min.)) for the user so that they can set a new password) and `nodemailer` (to actually send an email with the link to the user).
 
 ```js
 import dotenv from 'dotenv';
