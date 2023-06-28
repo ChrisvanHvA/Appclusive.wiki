@@ -44,4 +44,4 @@ At the end of the week I had a code review with Robert. I didn't necessarily had
 
 ## Reflection
 
-This week, my primary focus was on frontend development for some of the pages. Besides that I did a lot of small improvements, not really interesting to show tho. The code review later on in the week showed that we are on the right track! Next week we'll start the week of by doing a user test at [EEND](https://eend.nl/) in Utrecht, which I'm looking forward to.
+This week, my primary focus was on frontend development for some of the pages. Besides that I did a lot of small improvements, not really interesting to show tho. The code review later on in the week showed that we are on the right track! Next week we'll start the week of by doing a user test at [Eend](https://eend.nl/) in Utrecht, which I'm looking forward to.
