@@ -1,10 +1,7 @@
 # Product biography - Chris gabriel 
 ## Progress week 3 
 
-## User testing, landing page
-
-
-## user testing 
+### user testing 
 
 User testing is a critical step in the development of any application, especially for Appclusive.
 By conducting user tests, we hope to get a better understanding on how companies and designers will browse through our application and gather valuable insights to create an application that caters to the diverse needs of its users.
@@ -20,9 +17,9 @@ Eend was established by two highly skilled nerds with a lot of knowledge when it
 In our test plan document, you can discover all the test results, we noticed that Eend was already a highly skilled office that know their way around the WCAG guidelines extremely well, therefore it was more important for us that they went through the user flow and give us feedback on what it's like to navigate the application. 
 We found some critical bugs and also got feedback on the structure of the application, which was rather helpful for us. 
 besides this, we also had a very lovely talk about inclusive coding and best practices. 
-we realised that our time with them would be well spent gaining information and tips that we can include in not only this application, but also in future projects.
+we realized that our time with them would be well spent gaining information and tips that we can include in not only this application, but also in future projects.
 
-## Landing page
+### Landing page
 
 A landing page plays a vital role in any application, serving as the gateway to engage and captivate users. It is the first impression that users have of an application, making it essential to create a compelling and user-friendly landing page.
 
@@ -44,7 +41,7 @@ Once I was done the page still felt a a bit static, most of our application does
 
 ![dog blinking](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/23c4e874-8f72-4154-9eeb-ae6f67394cd4)
 
-## reflection
+### reflection
 
 This was in my opinion a very important week, even though it didn't feel all too long cause we didn't have that many office days, we still added a ton of important features and felt more included in the company environment, due to the emails and talks with coding professionals.
 for next week, it is important that we start focusing on finalizing the project, so that we don't have to stress in our final week.
