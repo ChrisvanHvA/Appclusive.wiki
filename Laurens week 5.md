@@ -19,3 +19,64 @@ DECLARE
     RETURN NULL;
 END;
 ```
+
+Later on in the week, I went to work on a lot of the relatively smaller things that still had to be done. For example, I added actualy functionality to the admin role so only project admins can assign users or edit the project. I also fixed a massive oversight which caused checklists to be added, but not deleted when editing a project's accessibility level. This caused projects to sometimes have over 200 checklists even though there are only 64 guidelines in total. In the process of fixing this, I also improved the speed of the project checklist generation significantly. Before, this was done by looping through the guidelines using Javascript. I changed it so it's all done by one (cool) query. The query is as follows:
+
+```sql
+INSERT INTO project_checklists (project_id, wcag_item_id, is_completed, assignees)
+SELECT projects.project_id, wcag_item.wcag_item_id, false, array[]::integer[]
+FROM projects
+JOIN wcag_item ON LENGTH(projects.wcag_level) >= LENGTH(wcag_item.wcag_level)
+WHERE projects.project_id = ${projectId}
+AND NOT EXISTS (
+	SELECT 1
+	FROM project_checklists
+	WHERE project_checklists.project_id = projects.project_id
+	AND project_checklists.wcag_item_id = wcag_item.wcag_item_id
+)
+```
+
+This query adds any checklists to a project if the length of the level is equal to or lower than the project's level. So if the level is `AA`, any checklists with level `A` and `AA` get added. After this, I also improved the deletetion of checklists for if the project's level becomes lower. This query is similar to the one above but I'm still gonna show it off😎
+
+```sql
+DELETE FROM project_checklists
+WHERE project_id = ${projectId}
+AND wcag_item_id IN (
+	SELECT wcag_item_id
+	FROM wcag_item
+	WHERE LENGTH(wcag_item.wcag_level) > (
+		SELECT LENGTH(projects.wcag_level)
+		FROM projects
+		WHERE projects.project_id = ${projectId}
+	)
+)
+```
+
+After this, I was bored so I added a functionality to upload profile pictures to our supabase bucket. A lot of the ground work was already laid down for this by Nina, who had implemented Multer to upload files to the local disk. I just built upon this to upload the file to our bucket. Below is (some of) the code responsible for this.
+
+```js
+const saveFileToBucket = async (file, oldPath) => {
+    const fileExt = file.originalname.split('.').pop();
+
+    const { data, error } = await supabase.storage
+        .from('user_avatars')
+        .upload(`${crypto.randomUUID()}.${fileExt}`, file.buffer, {
+            contentType: file.mimetype
+        });
+
+    if (error) {
+        console.error(error);
+        return null;
+    } else if (data && data.path) {
+        if (oldPath) {
+            supabase.storage.from('user_avatars').remove([oldPath]);
+        }
+        return process.env.SUPABASE_AVATARS_BUCKET + data.path;
+    }
+
+    return null;
+};
+
+```
+
+I am currently in the process of reworking this file so images from disk storage can be saved to the bucket too. Currently, the image is stored in memory and then gets saved to the bucket. Just for future proofing I'd like to make it so images that are stored the disk can be uploaded to our bucket using this same function.
