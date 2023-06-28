@@ -7,3 +7,5 @@ After our initial setup was completed, I went work on the "project card componen
 <p align="center">
 	<img src="images-laurens/s1-project-card.png" alt="project card">
 </p>
+
+## [Week 2](<Laurens week 2>)
