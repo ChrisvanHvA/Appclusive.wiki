@@ -70,3 +70,114 @@ filterTasksByLevel: function (tasks, level) {
     return tasks.filter(task => task.wcag_level === level);
 }
 ```
+
+This week I also worked on the project settings page. I copied the project creation page, since it had all elements I needed and started to working on updating the project info. 
+
+```js
+async update(projectId, updateData) {
+    try {
+        const { title, description, wcag_level: newWcagLevel } = updateData;
+
+        await sql`
+            UPDATE projects
+            SET title = ${title ?? sql`title`},
+            description = ${description ?? sql`description`},
+            wcag_level = ${newWcagLevel ?? sql`wcag_level`}
+            WHERE project_id = ${projectId}
+        `;
+
+        return true;
+    } catch (error) {
+        console.error(error);
+        return false;
+    }
+}
+```
+
+When you add the possibility to update your project, it's only right to also give the option to delete the project.
+
+```js
+async deleteProject(projectId) {
+    try {
+        await Promise.all([
+            sql`DELETE FROM project_users
+                WHERE project_id = ${projectId};`,
+            sql`DELETE FROM project_checklists
+                WHERE project_id = ${projectId};`,
+            sql`DELETE FROM projects 
+                WHERE project_id = ${projectId};`
+        ]);
+        return true;
+    } catch (error) {
+        console.error(error);
+        return false;
+    }
+}
+```
+
+The last thing I did this week was adding `multer` so users are able to upload a profile picture to their profile. This feature is definitely not something that makes or brakes our project, but it adds a lot of personality to the users profile.
+
+```js
+// imports
+
+const userModel = new UserModel();
+const storage = multer.diskStorage({
+    destination: (req, file, cb) => {
+        cb(null, 'public/uploads/');
+    },
+    filename: (req, file, cb) => {
+        cb(null, Date.now() + '-' + file.originalname);
+    }
+});
+
+const upload = multer({ storage: storage });
+
+// router.get('/', {});
+
+router.post(
+    '/',
+    upload.single('avatar'),
+    validationChecks,
+    handleValidationErrors('settings'),
+    async (req, res) => {
+        const user = req.user;
+
+        // other route stuff
+
+        if (!req.file) {
+            // TODO: handle error
+            console.log('No file uploaded');
+            return res.redirect('/settings');
+        }
+
+        const avatar = req.file.path;
+        await userModel.updateProfilePic(user.user_id, avatar);
+
+        return res.redirect('/settigns');
+    }
+);
+```
+```js
+async updateProfilePic(user_id, profile_pic) {
+    try {
+        await sql`
+            UPDATE users
+            SET profile_pic = ${profile_pic}
+            WHERE user_id = ${user_id}
+        `;
+        return true;
+    } catch (error) {
+        console.log(error);
+        return false;
+    }
+}
+```
+
+---
+
+## Code review
+
+
+---
+
+## Reflection
