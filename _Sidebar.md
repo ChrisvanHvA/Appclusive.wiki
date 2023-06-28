@@ -39,6 +39,7 @@
 * [Week 3](<Laurens week 3>)
 * [Week 4](<Laurens week 4>)
 * [Week 5](<Laurens week 5>)
+* [Reflection](<Laurens reflection>)
 
 ### [Maijla Ikiz](<Productbiografie Maijla>)
 
