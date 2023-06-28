@@ -41,10 +41,11 @@
 * [Week 5](<Laurens week 5>)
 * [Reflection](<Laurens reflection>)
 
-### [Maijla Ikiz](<Productbiografie Maijla>)
+### [🤓 Maijla Ikiz](<Productbiografie Maijla>)
 
 * [Week 1](<mayla-week-1>)
 * [Week 2](<mayla-week-2>)
+* [Week 3](<mayla-week-3>)
 
 ### [Nina Vens](<Productbiografie Nina>)
 
