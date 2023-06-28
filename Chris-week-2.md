@@ -15,6 +15,7 @@ It is important that the application has a seamless and enjoyable experience on 
 After a feedback session with my peers we came to the agreement that we didn't want to change the original design too much and also to make the mobile design not too cluttered with design elements, cause the content will always be the main priority of the application.
 
 I started creating more designs in Figma:
+
 ![image](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/e0a99cbb-d1aa-4540-819b-132d1fa24aa1)
 
 
@@ -45,5 +46,5 @@ Categorizing elements in an application is of utmost importance as it provides s
 
 ## Reflection
 This week a very productive week for everyone, not only did we come up with a lot of good designs we can use, we also started coding. as for me, I may have spent too much time designing, and not a lot of coding.  
-After a talk with our client we got approval to incorporate the new style into the application, and even add some style elements to the desktop version to make them feel more similair.
+After a talk with our client we got approval to incorporate the new style into the application, and even add some style elements to the desktop version to make them feel more similar.
 
