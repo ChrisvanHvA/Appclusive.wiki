@@ -1,7 +1,8 @@
 # Product biography - Chris gabriel 
 ## Progress week 2 
 
-## Design changes 
+### Design changes 
+
 In the second week of our final assignment of the minor Web design & development we focused on developing the designs into static pages and slowly integrate the functionalities. 
 
 After gaining approval from our client to change the mobile design style, we created a custom header for mobile users to create an authentic app feel, 
@@ -17,8 +18,6 @@ After a feedback session with my peers we came to the agreement that we didn't w
 I started creating more designs in Figma:
 
 ![image](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/e0a99cbb-d1aa-4540-819b-132d1fa24aa1)
-
-
 
 ![walkthrough image](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/f4dd53b4-4af1-47ad-ac13-e467960a9e2e)
 
@@ -39,13 +38,15 @@ his name is Clue.
 
 ![guide dog image](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/d35bdd0f-99db-447a-917c-f1292ebe6338)
 
-## Coding
+### Coding
+
 We needed a page that shows the categories so I started developing the categories page, it consisted out of elements with text that will be pulled from the API and a loading bar that shows your progress on a certain category. 
 Categorizing elements in an application is of utmost importance as it provides structure, organization, and ease of use for users. 
 
 ![categories](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/041a84a0-3f83-4c7d-ba4a-3da433d8c883)
 
-## Reflection
+### Reflection
+
 This week a very productive week for everyone, not only did we come up with a lot of good designs we can use, we also started coding. as for me, I may have spent too much time designing, and not a lot of coding.  
 After a talk with our client we got approval to incorporate the new style into the application, and even add some style elements to the desktop version to make them feel more similar.
 
