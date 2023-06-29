@@ -20,4 +20,22 @@ aarrggghhh
 
 ## CSS to the Rescue
 
-- 
+- **Experimented with new CSS techniques:** I don't think we really experimented with new CSS techniques, mainly because we wanted our application to be able to be used by everyone (which includes different browser support). We did use some things little things like data attributes and selecting them in CSS by using `^=` which is not really a new CSS technique but takes your CSS to a new level.
+
+- **Content, form & interaction come together as one:** 
+
+- **Use CSS and HTML so they compliment each other:** During this project we made sure we'd written semantic HTML and efficient CSS. All the key features work with only HTML and CSS and only features that add something extra work with an extra layer of JavaScript. This resulted in our CSS containing a lot of smart selectors such as `^=`, `>`, `+` and `~`.
+
+- **No frameworks, JS pre-processors, no classes and id's:** We threw this one out the door. Especially the no classes en id's part, was something that could never happen. It would result in too much work on the CSS side and changing the structure of something would be an absolute nightmare (to not even start about the fact that we're using the same components on different pages..).
+
+---
+
+## Browser Technologies
+
+- **Student can comprehend the core functionality of a use case:**
+
+- **Accessibility - pleasant user experience:**
+
+- **Progressive Enhancement: knows and applied progressive enhancement in their project:**
+
+- **Feature Detection - knows how to apply feature detection:**
