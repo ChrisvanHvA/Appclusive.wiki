@@ -105,3 +105,7 @@ Final design:
 <img src="images-sasja/categories-3.jpg" alt="Checklist component" width="500px">
 
 <br>
+
+## Current prototype
+
+<img src="images-sasja/s3-fin-desktop.gif" alt="Checklist component">
