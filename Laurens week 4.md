@@ -18,7 +18,6 @@ Later on in the week, I did a check on the accessibility of our own project. To 
 
 I had this week's code review with Justus, together with Sasja. We mostly discussed what our current focus in the project lies on and if we would have enough time to reach all our goals. After this meeting, we adjusted some our set goals. We've decided to add one more feature to our project, which is adding users to a project. This way, you can work together with other people on a project and share your progress. If we have more time after adding this feature, we'd also like to add assigning tasks to users. However, we'd rather have a finished project with less features than a project with a lot of unfinished features.
 
-
 On Friday, Sanne visited us at the Theo Thijssen Huis, to give feedback and to check out our little working space :3. We had a short but sweet meeting in which we showcased our progress. Overall we had made steady progress. A big change we made since our last meeting was a simplification of the desktop sidebar. We wanted to have a few options to always be accessible, but the current sidebar was just way too big. Our new sidebar initially shows a few quick actions with icons. On hover, the sidebar expands and shows the full sidebar with labels. Sanne quite liked this because it was a good balance between accessibility and simplicity.
 
 <p align="center">
@@ -55,7 +54,7 @@ import projectUserModel from '../models/projectUserModel.js';
 const ProjectUserModel = new projectUserModel();
 
 const hasAccessToProject = async (req, res, next) => {
-    const match = await findRoute(req.originalUrl);
+	const match = await findRoute(req.originalUrl);
 	const projectIdIndex = match.paramNames.indexOf('projectId');
 	const projectId = match.paramValues[projectIdIndex];
 
@@ -63,12 +62,13 @@ const hasAccessToProject = async (req, res, next) => {
 		return next();
 	}
 
-
 	const user = res.locals.user;
 	const hasAccess = await ProjectUserModel.hasAccessToProject(projectId, user?.user_id);
 
 	return hasAccess ? next() : res.redirect('/not-found');
-}
+};
 
 export { hasAccessToProject };
 ```
+
+## [Week 5](<Laurens week 5>)

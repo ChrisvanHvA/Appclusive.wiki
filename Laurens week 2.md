@@ -42,3 +42,5 @@ The above code is the middleware that gets called on every route which supplies 
 ### Code review
 
 In week 2, I also had a short code review with Joost. Since this was only week 2 of the project, we mostly looked at the overall structure of the code and the coding standards we set for ourselves. Joost was happy with the structure of the code and the coding standards. He also gave us access to his api with data about the WCAG guidelines. However, we chose to keep our current data source of webscraped data from [a11yproject](https://www.a11yproject.com/checklist/). This website provides the WCAG guidelines in a readable format and also provides tips on how to implement these guidelines. We chose to use this data source because it is more readable and provides more information than the api from Joost.
+
+## [Week 3](<Laurens week 3>)

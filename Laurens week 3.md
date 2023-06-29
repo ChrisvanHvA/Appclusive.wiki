@@ -25,3 +25,5 @@ Later on in the week, I also inserted the wcag guidelines category page (which S
 ### Code review
 
 This week, I held a code review with Robert. I didn't really have any questions beforehand but I thought it would still be useful to see other's progress and have Robert take a look at my code. Robert was happy with the progress we made. The only remark he had on our code was that it may be too divided for the scope of the project. In larger projects it may make more sense to divide your code as much as we do, but for this project it may be a bit overkill. Since we've already divided our code this much (and it's not really a bad thing), we decided to keep it this way.
+
+## [Week 4](<Laurens week 4>)
