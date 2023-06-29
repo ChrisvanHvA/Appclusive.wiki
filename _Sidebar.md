@@ -47,6 +47,8 @@
 * [Week 2](<mayla-week-2>)
 * [Week 3](<mayla-week-3>)
 * [Week 4](<mayla-week-4>)
+* [Week 5](<mayla-week-5>)
+* [Reflection](<mayla-reflection>)
 
 ### [Nina Vens](<Productbiografie Nina>)
 

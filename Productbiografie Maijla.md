@@ -11,6 +11,10 @@ Throughout the project I will be documenting my progress here:
 ## 🗂️ Quick navigation
 * [Week 1](<mayla-week-1>)
 * [Week 2](<mayla-week-2>)
+* [Week 3](<mayla-week-3>)
+* [Week 4](<mayla-week-4>)
+* [Week 5](<mayla-week-5>)
+* [Final reflection](<mayla-reflection>)
 
 
 
