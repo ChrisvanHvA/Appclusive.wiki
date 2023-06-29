@@ -8,3 +8,7 @@ Appclusive is an all-in-one web tool designed specifically for UX designers and 
 
 * [Week 1 [30/05 - 02/06]](<nina-week-1>)
 * [Week 2 [05/06 - 09/06]](<nina-week-2>)
+* [Week 3 [12/06 - 16/06]](<nina-week-3>)
+* [Week 4 [19/06 - 23/06]](<nina-week-4>)
+* [Week 5 [26/06 - 30/06]](<nina-week-5>)
+* [Reflection](<nina-reflection>)
