@@ -1,4 +1,4 @@
-## Pre week 1
+## 🤓 Pre week 1
 
 The week before the first week of the project we were briefed about the different cases we could choose from. Based on my interests I decided to go for Appclusive. A prototype made by Sanne Duinker about motivating UX Designers to improve the accessibility of their designs.
 
@@ -8,7 +8,7 @@ For this project I will be working together with Eva Zaadnoordijk, Laurens Duin,
 
 <br>
 
-# Week 1
+# 📅 Week 1
 
 > 30-05-2023 - 02-06-2023
 
@@ -19,3 +19,7 @@ I personally went to work to set up a document which describes our coding standa
 <br>
 
 <img src="images-sasja/checklist.gif" alt="Checklist component" width="500px">
+
+## ❤️ Current prototype
+
+<img src="images-sasja/s1-fin-desktop.gif" alt="Checklist component">
