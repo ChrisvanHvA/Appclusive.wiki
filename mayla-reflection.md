@@ -1,4 +1,10 @@
-super leuke intro hier idk kan niks bedenken
+Welcome to my super cool and interesting final reflection! As mentioned several times, I am very proud of my team and the amount of work we were able to achieve within a short period of time. We all worked together really well and established a nice little bond. Our skills and experience all complimented each other, resulting in a nice balance and workload. Each day we held a stand-up to discuss what we have been up to and what needs to be done. These stand-ups also helped us stay realistic when it came to features and enabled us to re-prioritize tasks daily.
+
+I am very grateful to have been able to work with this team on Appclusive. It was a fun project and helped me learn how to not do everything by myself. I knew I could trust the people I worked with and knew they could handle their tasks. I provided as much help as I could to those who needed and shared my knowledge with them. We have used all of our time efficiently, we never slacked and I think it shows. Dare I say... we all deserve at least a 9 for this project? (I know some teachers are allergic to giving 10s)
+
+Like I said, I learned how to let things go. I grew a lot on my soft-skills, rather than the hard technical skills. I took a more project-manager/tech lead roll upon me and focused more on back-end tasks. I was happy to do so and enjoyed my time a lot! Now it's time to reflect upon how I (mostly my team and I since we did this together) applied all the courses of the minor during this Meesterproef.
+
+Have fun reading I guess!
 
 ## General
 
