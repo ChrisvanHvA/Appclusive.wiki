@@ -32,10 +32,10 @@ aarrggghhh
 
 ## Browser Technologies
 
-- **Student can comprehend the core functionality of a use case:**
+- **Student can comprehend the core functionality of a use case:** Before implementing new features, we always assessed their relevance to the project's core. Non-core features were debated for their worth. Because we were a large group, we eventually included many non-core features. Core features were implemented to function without Javascript. After meeting our client, we created a task list based on the project description and user stories.
 
-- **Accessibility - pleasant user experience:**
+- **Accessibility - pleasant user experience:** Since our application was about accessibility for applications. We made sure our application was super accessible (and has WCAG level AAA, highest level). Besides having an application that accessible by the rules (WCAG guidelines), we also made sure to test our application and implement feedback from those who'd seen our app.
 
-- **Progressive Enhancement: knows and applied progressive enhancement in their project:**
+- **Progressive Enhancement: knows and applied progressive enhancement in their project:** Progressive enhancement was integrated into the project by ensuring that the core functionality operates without JavaScript. Semantic HTML and CSS were primarily utilized, with JavaScript serving only to enhance the application, not to make it work. While the focus was not heavily on progressive enhancement, the "assign users" feature employed JavaScript for displaying the button, which implies progressive enhancement.
 
-- **Feature Detection - knows how to apply feature detection:**
+- **Feature Detection - knows how to apply feature detection:** Wasn't really applied since we wanted browser support and accessibility for all user. Container queries were actually used, and a fallback was set for this.
