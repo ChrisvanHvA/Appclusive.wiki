@@ -132,8 +132,12 @@ Next week we're going to focus on getting as much done as possible. Since the we
 
 <br>
 
-<img src="images-sasja/dialog.png alt="Checklist component" width="200px">
+<img src="images-sasja/dialogs.png" alt="Checklist component" width="200px">
 
 <br>
 
 On Monday, we'll also be visiting [Eend](https://eend.nl/) in Utrecht for user testing. We'll be testing our project with a few people to see if they can find their way around the project and to see if they can complete the checklist. We'll be using the feedback we get from the user tests to improve the project.
+
+## Current prototype
+
+<img src="images-sasja/s3-fin-desktop.gif" alt="Checklist component">
