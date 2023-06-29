@@ -82,4 +82,68 @@ I am currently in the process of reworking this file so images from disk storage
 
 On Wednesday. We decided we wanted to finish the project so we could use the rest of the time to get our documentation in order. We started by picking and choosing which issues we were still going to close. A lot of the day was just loads of smaller fixes, tweaks, features etc. A relatively larger feature I added today was a dark theme. A lot of work for this had already been done throughout the process because of our use of CSS variables. All I needed to do was change some colors here and there and build a script which sets the theme according to choice. This could be done using the CSS `prefers-color-scheme` media query. However, we chose not to use this media query because we want the default theme to be the light theme since that's the theme the application was originally designed in. The theme preference gets stored inside localstorage.
 
+In the final hours of the project, I decided to quickly implement socket.io to update checklists as they are checked in realtime across all clients. The code for this was pretty simple. After setting up a basic rooms system based on the project id and current checklist category, I just needed to emit a socket event whenever a checklist item is checked. This event gets picked up by the server which then emits the event to all clients in the same room. The client then updates the checklist item accordingly. The code for this is as follows:
+
+```js
+socket.on('checklist:update', (id) => {
+	const checkbox = document.querySelector(`#${id}`);
+	const formElement = checkbox.closest('form');
+	const isCompleted = formElement.querySelector('input[name="is_completed"]');
+
+	checkbox.checked = !checkbox.checked;
+
+	const newValue = isCompleted.value === 'true' ? false : true;
+	isCompleted.value = newValue;
+	updateProgress();
+});
+```
+
+On the server, rooms are managed as follows:
+
+```js
+const rooms = {};
+
+socket.on('checklist:join', async (url, userId) => {
+	const match = await findRoute(url);
+	const category = url.split('category=')[1] ?? null;
+
+	if (
+		match.route.path !== '/project/:projectId' ||
+		match.paramValues < 1 ||
+		!category ||
+		!userId
+	) {
+		return;
+	}
+
+	const projectId = match.paramValues[0];
+
+	socket.join(`${projectId}_${category}`);
+	socket.room = `${projectId}_${category}`;
+
+	let user = await userModel.getUser(userId);
+
+	if (user) {
+		if (!rooms[socket.room]) {
+			rooms[socket.room] = [];
+		}
+
+		if (user.profile_pic) {
+			user.profile_pic = process.env.SUPABASE_IMAGE_BUCKET + user.profile_pic;
+		}
+
+		user = { ...user, socketId: socket.id };
+		rooms[socket.room].push(user);
+	}
+
+	io.in(socket.room).emit('users:update', rooms[socket.room]);
+});
+```
+
+With the little time I had left, I also made a small component to the project sidebar which shows the users that are currently online in the project. This component is also updated in realtime as users "join" and "leave" the page.
+
+![currently active users component](images-laurens/s5-current-active.png)
+
+The image also shows the user's full name on hover, but the loading state dissapears when I take a screenshot😞.
+
 ## [Reflection](<Laurens reflection>)
