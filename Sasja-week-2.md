@@ -1,10 +1,10 @@
-# Week 2
+# 📅 Week 2
 
 > 05-06-2023 - 09-06-2023
 
 During week 2 we went deeper into writing code for the project. 
 
-## Code
+## 💻 Code
 
 I continued tweaking the checklist component I made last week. The style of the items now match the mobile design better and together with my teammates we implemented database functionality to the component. The items are now fetched from a database and can be checked off.
 
@@ -77,7 +77,7 @@ Besides working on my own assigned tasks I've been quite busy helping my teammat
 
 <br>
 
-## Design & breakdowns
+## 🖌️ Design & breakdowns
 
 When it comes to design I've worked on creating a couple of breakdowns for different pages with Eva. 
 
@@ -106,6 +106,6 @@ Final design:
 
 <br>
 
-## Current prototype
+## ❤️ Current prototype
 
-<img src="images-sasja/s3-fin-desktop.gif" alt="Checklist component">
+<img src="images-sasja/s2-fin-desktop.gif" alt="Checklist component">

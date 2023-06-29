@@ -1,10 +1,10 @@
-# Week 4
+# 📅 Week 4
 
 > 19-06-2023 - 13-06-2023
 
 During week 4 we had a user test and worked to finish as much of the project as possible.
 
-## User test
+## 🧍 User test
 
 On monday 19-06-2023 we went to [Eend](https://eend.nl/) in Utrecht. Eend is a digital agency that focuses on accessibility. We went there to user test our prototype and chat about accessibility. We had a great time and got some great feedback.
 
@@ -21,9 +21,9 @@ Below are some of the most important points of feedback we got:
 
 Generally I'm quite happy we decided to go to Eend for a user test (Thanks for the idea Vasilis!). We got to meet some great people and got some great feedback. I think we can use the feedback to improve the project.
 
-## Features
+## ⭐ Features
 
-### Dialogs
+### 🖥️ Dialogs
 
 I worked on the dialogs for the app. I made sure that the dialogs were accessible and that they were styled correctly. I also made sure that the dialogs were responsive and that they worked on mobile. To add and open dialogs on pages I wrote the following code: 
 
@@ -104,6 +104,6 @@ Then, in the index.hbs, the dialogs get rendered based on passed data.
 {{/each}}
 ```
 
-## Current prototype
+## ❤️ Current prototype
 
 <img src="images-sasja/s4-fin-desktop.gif" alt="Checklist component">

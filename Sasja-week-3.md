@@ -1,4 +1,4 @@
-# Week 3
+# 📅 Week 3
 
 > 12-06-2023 - 16-06-2023
 
@@ -122,11 +122,11 @@ Icons could then be added as follows:
 This way we no longer have to export icons to svg and import them by hand. We can now simply add the icon class and the icon name to the icon component.
 
 
-## Throughout the week
+## 📈 Throughout the week
 
 Besides working on my assigned tasks, I was often busy helping my team members with their tasks. This was a great way to learn more about the project and to get a better understanding of the codebase. Most team members work on different branches throughout the week. Often times I would help by connecting my laptop to a large screen and walking through merges with them. This way we could easily spot any merge conflicts and resolve them together.
 
-## What's next?
+## 🤔 What's next?
 
 Next week we're going to focus on getting as much done as possible. Since the week after that is the last week of the project, with thursday being the final presentation, we only want to use that week for bug fixes and finishing touches. Currently I've begun working on adding dialog modals to the project. These modals will be used to display information to the user.
 
@@ -138,6 +138,6 @@ Next week we're going to focus on getting as much done as possible. Since the we
 
 On Monday, we'll also be visiting [Eend](https://eend.nl/) in Utrecht for user testing. We'll be testing our project with a few people to see if they can find their way around the project and to see if they can complete the checklist. We'll be using the feedback we get from the user tests to improve the project.
 
-## Current prototype
+## ❤️ Current prototype
 
 <img src="images-sasja/s3-fin-desktop.gif" alt="Checklist component">
