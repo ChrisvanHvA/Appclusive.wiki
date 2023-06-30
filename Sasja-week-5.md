@@ -205,6 +205,8 @@ The HTML renders the result as follows:
 {{/if}}
 ```
 
+<img src="images-sasja/validator.gif" alt="Checklist component">
+
 ## 😄 Appclusive checklist walkthrough
 
 When making an app about an accessability checklist, it's important we follow the checklist ourselves. Together with Maijla I went through the checklist to make sure the app is as accessible as possible.
