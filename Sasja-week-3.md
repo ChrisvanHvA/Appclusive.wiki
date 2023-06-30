@@ -132,7 +132,7 @@ Next week we're going to focus on getting as much done as possible. Since the we
 
 <br>
 
-<img src="images-sasja/dialogs.png" alt="Checklist component" width="400px">
+<img src="images-sasja/dialogs.png" alt="Checklist component">
 
 <br>
 
