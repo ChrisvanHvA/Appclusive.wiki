@@ -1,6 +1,6 @@
 # Week 2
 
-> 30-05-2023 - 02-06-2023
+> 05-06-2023 - 09-06-2023
 
 At the beginning of week two, we decided to work further on the mobile design. We were struggling a little bit because the desktop design contained so much content, it was almost impossible to put all of this on the mobile screen. So we decided to create an extra screen between the projects dashboard page and the checklist. We also decided to hide the “sidebar” that show all the metadata of the project on mobile. Now it’s just visible on mobile if you click the info button on the side of the page. 
 
