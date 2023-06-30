@@ -36,12 +36,16 @@ All in all, I feel like I've struck gold getting the team I got. I'm proud of th
 |-|-|
 | ![Checklist component](images-sasja/s1-fin-desktop.png) | ![Checklist component](images-sasja/s1-fin-desktop-checklist.png) |
 
+<br>
+
 ### Week 2
 
 | | |
 |-|-|
 | ![Checklist component](images-sasja/s2-fin-desktop.png) | ![Checklist component](images-sasja/s2-fin-desktop-checklist.png) |
 | ![Checklist component](images-sasja/s2-fin-mobil.png) | ![Checklist component](images-sasja/s2-fin-mobile-checklist.png) |
+
+<br>
 
 ### Week 3
 
@@ -50,12 +54,16 @@ All in all, I feel like I've struck gold getting the team I got. I'm proud of th
 | ![Checklist component](images-sasja/s3-fin-desktop.png) | ![Checklist component](images-sasja/s3-fin-desktop-checklist.png) |
 | ![Checklist component](images-sasja/s3-fin-mobile.png) | ![Checklist component](images-sasja/s3-fin-mobile-checklist.png) |
 
+<br>
+
 ### Week 4
 
 | | |
 |-|-|
 | ![Checklist component](images-sasja/s4-fin-desktop.png) | ![Checklist component](images-sasja/s4-fin-desktop-checklist.png) |
 | ![Checklist component](images-sasja/s4-fin-mobile.png) | ![Checklist component](images-sasja/s4-fin-mobile-checklist.png) |
+
+<br>
 
 ### Week 5
 

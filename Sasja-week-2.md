@@ -93,10 +93,9 @@ Because of this, the original design we received from Sanne didn't match the new
 
 <br>
 
-<div style="display: flex; width: 600px;">
-    <img src="images-sasja/categories-1.jpg" alt="Checklist component" width="100%">
-    <img src="images-sasja/categories-2.jpg" alt="Checklist component" width="100%">
-</div>
+| | |
+|-|-|
+| ![Checklist component](images-sasja/categories-1.jpg) | ![Checklist component](images-sasja/categories-2.jpg) |
 
 <br>
 
