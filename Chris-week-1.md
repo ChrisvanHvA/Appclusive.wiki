@@ -4,14 +4,14 @@
 ### Introduction
 Our task was to create a webtool called Appclusive, Appclusive is a groundbreaking application developed to assist companies, Designers and developers in creating inclusive websites and applications. Designed by a student at the Amsterdam University of Applied Sciences, this innovative tool aims to help make websites and applications more inclusive by following the WCAG guidelines and keep track of your progress. 
 
-The application acts as a hub for resources and best practices, offering a vast repository of information on inclusive design principles, coding techniques, and assistive technologies. Through Appclusive, developers can keep track of accessibility in their application and ensure that their digital creations meet the highest standards of inclusivity. 
+The application acts as a hub for resources and best practices, offering a vast repository of information on inclusive design principles, coding techniques, and assistive technologies. Through Appclusive, developers can keep track of accessibility in their application and ensure that their digital creations meet the highest standards of inclusively. 
 
 
 The first week was a good insight into how everyone performs in the team and which skills we bring to the table, there were certain things that went flawless and other things that took longer than needed to create.
 
 ### Tasks: Setup and designing
 
-We started this project off with a brief meeting with Sanne Duinker, a former student of the Amsterdam University of Applied Sciences who created the designs for Appclusive, after going over her work we decided it would be in our best interest to create one large team that works together in order to make appclusive a fully function application, rather than just a prototype, our team consists of 8 individuals: Chris Gabriel III, Nina Vens, Laurens Duin, Maijla Ikiz, Sasja Koning and Eva Zaadnoordijk. 
+We started this project off with a brief meeting with Sanne Duinker, a former student of the Amsterdam University of Applied Sciences who created the designs for Appclusive, after going over her work we decided it would be in our best interest to create one large team that works together in order to make Appclusive a fully function application, rather than just a prototype, our team consists of 6 individuals: Chris Gabriel III, Nina Vens, Laurens Duin, Maijla Ikiz, Sasja Koning and Eva Zaadnoordijk. 
 
 I started off by creating a GitHub repository and sharing it with my teammates. we swiftly created a structure and assigned one person as our git master, the Amsterdam University of Applied Sciences.
 ![readme image](https://github.com/ChrisvanHvA/Appclusive/assets/90341211/09d499c5-65f5-476a-8086-0ecb855adcce)
