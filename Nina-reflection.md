@@ -1,4 +1,6 @@
-aarrggghhh
+I also reflected on my progress per week, you can find that on the corresponding progress pages.
+
+I'm incredibly proud of my team and the remarkable work we accomplished in a short time. Our collaboration was fantastic, with complementary skills and a balanced workload. Daily stand-ups kept us on track and realistic with our goals. Working on Appclusive was a fun experience that taught me the value of teamwork and delegation. I'm grateful for the opportunity to apply the lessons from the minor program. Enjoy reading!
 
 ---
 
@@ -39,3 +41,26 @@ aarrggghhh
 - **Progressive Enhancement: knows and applied progressive enhancement in their project:** Progressive enhancement was integrated into the project by ensuring that the core functionality operates without JavaScript. Semantic HTML and CSS were primarily utilized, with JavaScript serving only to enhance the application, not to make it work. While the focus was not heavily on progressive enhancement, the "assign users" feature employed JavaScript for displaying the button, which implies progressive enhancement.
 
 - **Feature Detection - knows how to apply feature detection:** Wasn't really applied since we wanted browser support and accessibility for all user. Container queries were actually used, and a fallback was set for this.
+
+---
+
+## Progressive Web Apps
+
+- **Serverside rendering - you’ve implemented serverside rendering and have articulated how it works and why you should want it:** Our whole application is build on serverside rendering, too serve the website to the user as quickly as possible.
+
+- **Service Worker - you’ve implemented a useful Service Worker:** We decided to not implement a service worker, because there were other more relevant things to do. Besides that we knew we were going to get cache issues and that would take a lot of time to fix (we're not really service worker masters).
+
+- **Critical render path - you’ve enhanced the critical render path for a better runtime or perceived performance in multiple ways and have described how you managed to do this:** We did not really focus on the critical rendering path since we were busy with building the key features. We did make sure to add `defer` too our scripts and chose too use svg files since they're smaller then png files.
+
+---
+
+## Human Centered Design
+
+
+Since our project was not specifically designed for a specific user, the concept of Human Centered Design may not be applicable. Human Centered Design primarily focuses on understanding the behaviors, preferences, and experiences of a specific user in order to prioritize their needs and create tailored solutions. However, we did adopt a similar approach resembling Scrum, where we presented our client with a prototype on a weekly basis.
+
+---
+
+## Realtime Web
+
+We waited with implemented sockets too the last moment, since it wasn't a key feature but more a nice to have. I wasn't directly involved in implementing real-time web functionality, Laurens was the one who incorporated a socket into our application to facilitate live updates for our checklists. This is so when a user checks a WCAG checklist item, and another user is on the same page, they can immediately see the changes.
