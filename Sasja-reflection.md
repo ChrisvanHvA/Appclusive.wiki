@@ -28,6 +28,63 @@ All in all, I feel like I've struck gold getting the team I got. I'm proud of th
 <hr>
 <br>
 
+## 😃 Some fun progression
+
+### Week 1
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s1-fin-desktop.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s1-fin-desktop-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+### Week 2
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s2-fin-desktop.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s2-fin-desktop-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s2-fin-mobil.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s2-fin-mobile-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+### Week 3
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s3-fin-desktop.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s3-fin-desktop-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s3-fin-mobile.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s3-fin-mobile-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+### Week 4
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s4-fin-desktop.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s4-fin-desktop-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s4-fin-mobile.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s4-fin-mobile-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+### Week 5
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s5-fin-desktop.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s5-fin-desktop-checklist.png" alt="Checklist component" width="100%">
+</div>
+
+<div style="display: flex; width: 600px;">
+    <img src="images-sasja/s5-fin-mobile.png" alt="Checklist component" width="100%">
+    <img src="images-sasja/s5-fin-mobile-checklist.png" alt="Checklist component" width="100%">
+</div>
+
 # ✅ Reflection per course
 
 ## 🔥 Web App From Scratch
