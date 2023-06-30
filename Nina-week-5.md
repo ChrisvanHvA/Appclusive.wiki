@@ -188,6 +188,52 @@ Since this is the last week of the project I decided to format and clean (if not
 
 ---
 
+Since it is legally required to give a user the ability to delete their account, I added that.
+
+```js
+async deleteUser(user_id) {
+    try {
+        await Promise.all([
+            sql`DELETE FROM users
+                WHERE user_id = ${user_id};`,
+            sql`DELETE FROM project_users
+                WHERE user_id = ${user_id};`,
+            sql`UPDATE project_checklists
+                SET assignees = array_remove(assignees, ${user_id})
+                WHERE ${user_id} = ANY(assignees);`
+        ]);
+
+        return true;
+    } catch (error) {
+        console.error(error);
+        return false;
+    }
+}
+```
+
+While I was at it, i also decided to add the possibility to leave a project.
+
+```js
+async removeUserFromProject(user_id, project_id) {
+    try {
+        await Promise.all([
+            sql`DELETE FROM project_users
+                WHERE user_id = ${user_id} AND project_id = ${project_id}`,
+            sql`UPDATE project_checklists
+                SET assignees = array_remove(assignees, ${user_id})
+                WHERE project_id = ${project_id} AND ${user_id} = ANY(assignees);`
+        ]);
+
+        return true;
+    } catch (error) {
+        console.error(error);
+        return false;
+    }
+}
+```
+
+---
+
 ## Reflection
 
 This week has been a productive one as we approached the final stages of our project.
