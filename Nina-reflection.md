@@ -1,6 +1,7 @@
 I also reflected on my progress per week, you can find that on the corresponding progress pages.
 
-| [Week 1]() | [Week 2]() | [Week 3]() | [Week 4]() | [Week 5]() |
+| [Week 1](<nina-week-1>) | [Week 2](<nina-week-2>) | [Week 3](<nina-week-3>) | [Week 4](<nina-week-4>) | [Week 5](<nina-week-5>) |
+| --- | --- | --- | --- | --- |
 
 ---
 
