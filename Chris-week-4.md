@@ -43,6 +43,3 @@ The final one was made with the content of the original page but with a new CSS 
 
 This was in my opinion a very important week, even though it didn't feel all too long cause we didn't have that many office days, we still added a ton of important features and felt more included in the company environment, due to the emails and talks with coding professionals.
 for next week, it is important that we start focusing on finalizing the project, so that we don't have to stress in our final week.
-
-##coding
-
