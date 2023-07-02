@@ -1,4 +1,4 @@
-# Product biography - Chris gabriel 
+# Product biography - Chris Gabriel III
 ## Progress week 1 
 
 ### Introduction
