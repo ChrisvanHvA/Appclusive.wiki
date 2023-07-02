@@ -1,6 +1,10 @@
 I also reflected on my progress per week, you can find that on the corresponding progress pages.
 
-I'm incredibly proud of my team and the remarkable work we accomplished in a short time. Our collaboration was fantastic, with complementary skills and a balanced workload. Daily stand-ups kept us on track and realistic with our goals. Working on Appclusive was a fun experience that taught me the value of teamwork and delegation. I'm grateful for the opportunity to apply the lessons from the minor program. Enjoy reading!
+| [Week 1]() | [Week 2]() | [Week 3]() | [Week 4]() | [Week 5]() |
+
+---
+
+These past few weeks have been a lot  of fun. We had a blast and were highly motivated to create an outstanding application. Not only did we enjoy our assigned case, but we also added extra features and even designed our own merchandise. I am incredibly proud of what we have accomplished together in such a short time. Our collaboration was fantastic, with complementary skills and a balanced workload. Daily stand-ups kept us on track and realistic with our goals. Working on Appclusive was a fun experience that taught me the value of teamwork and delegation. I'm grateful for the opportunity to apply the lessons from the minor program. Enjoy reading!
 
 ---
 
@@ -24,7 +28,7 @@ I'm incredibly proud of my team and the remarkable work we accomplished in a sho
 
 - **Experimented with new CSS techniques:** I don't think we really experimented with new CSS techniques, mainly because we wanted our application to be able to be used by everyone (which includes different browser support). We did use some things little things like data attributes and selecting them in CSS by using `^=` which is not really a new CSS technique but takes your CSS to a new level.
 
-- **Content, form & interaction come together as one:** 
+- **Content, form & interaction come together as one:** We significantly revamped the initial designs we received. This involved making improvements to various aspects, both major and minor. Our aim was to create a more aesthetically pleasing and comprehensive application. Additionally, we paid attention to smaller yet significant details such as loading states and empty states, which were incorporated to provide a the best user experience possible.
 
 - **Use CSS and HTML so they compliment each other:** During this project we made sure we'd written semantic HTML and efficient CSS. All the key features work with only HTML and CSS and only features that add something extra work with an extra layer of JavaScript. This resulted in our CSS containing a lot of smart selectors such as `^=`, `>`, `+` and `~`.
 
